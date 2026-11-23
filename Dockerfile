@@ -4,7 +4,8 @@
 FROM python:3.11-slim
 
 # NEM time is AEST with no daylight saving, which is exactly Australia/Brisbane.
-# The scheduler's 04:30 and 20:30, and daily.py's date window, both depend on it.
+# The scheduler's 04:20 and 20:30, daily.py's date window, and the trading-day
+# folder the S3 drop writes to all depend on it.
 ENV TZ=Australia/Brisbane \
     PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1
@@ -17,7 +18,7 @@ WORKDIR /app
 COPY api/requirements.txt api/requirements.txt
 RUN pip install --no-cache-dir -r api/requirements.txt
 
-COPY src/nemweb.py src/backfill.py src/daily.py src/
+COPY src/nemweb.py src/backfill.py src/daily.py src/drop_s3.py src/
 COPY api/app.py api/scheduler.py api/
 
 # The warehouse is a mounted volume, not baked into the image, so data

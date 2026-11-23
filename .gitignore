@@ -10,3 +10,15 @@ docs/*.xlsx
 !data/reference/*
 .env
 src/test.py
+db/
+kafka/
+logs/
+models/
+reports/
+replay_out/
+replay/bookmarks.json
+AutogluonModels/
+data/reference/abs_*.parquet
+data/reference/himawari9_*.parquet
+data/reference/capacity_grid_*
+notebooks/test.ipynb

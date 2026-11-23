@@ -1,0 +1,17 @@
+{
+  "rows": 9130,
+  "years": [
+    2023,
+    2027
+  ],
+  "public_holidays": "python holidays 0.107",
+  "school_holidays": "data/reference/school_holidays_au.csv",
+  "school_holidays_sha256": "35f29429301076d3707bb27d57f1c49ae104ef7af949366167f01803d0765909",
+  "rules": {
+    "NSW1": "NSW holidays (ACT not separate)",
+    "is_xmas_period": "24 Dec - 2 Jan",
+    "is_bridge_day": "working weekday between non-working days, one a holiday",
+    "time_zone_fields": "evaluated at local noon"
+  },
+  "built_at": "2026-11-16T01:25:59.067034+00:00"
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NEMCast replay</title>
+<style>
+  :root { --text: #1f1f1e; --muted: #6b6a66; --line: #e4e2dc; --accent: #185fa5; --accent-bg: #e6f1fb;
+          --warn: #854f0b; --ok: #3b6d11; --err: #a32d2d; --bg: #f7f6f3; --card: #fff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .card { max-width: 860px; margin: 24px auto; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; }
+  .row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .sec { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 14px; }
+  .lbl { color: var(--muted); font-size: 13px; }
+  h1 { font-size: 17px; font-weight: 600; margin: 0; }
+  button, input { font: inherit; }
+  button { border: 1px solid #c9c7c0; background: #fff; border-radius: 8px; padding: 5px 12px; cursor: pointer; }
+  button:hover { background: #f1efe8; }
+  button.on { background: var(--accent-bg); color: var(--accent); border-color: #85b7eb; }
+  button.big { font-size: 18px; padding: 4px 14px; }
+  input { border: 1px solid #c9c7c0; border-radius: 8px; padding: 4px 8px; }
+  #clock { font-size: 28px; font-weight: 600; }
+  #bar { position: relative; height: 34px; cursor: pointer; margin-top: 8px; }
+  #bar .track, #bar .buf, #bar .play { position: absolute; top: 15px; height: 5px; border-radius: 3px; left: 0; }
+  #bar .track { right: 0; background: var(--line); }
+  #bar .buf { background: #b4b2a9; }
+  #bar .play { background: var(--accent); }
+  #knob { position: absolute; top: 9px; width: 17px; height: 17px; margin-left: -8px; border-radius: 50%; background: var(--accent); }
+  .bm { position: absolute; top: 0; width: 2px; height: 10px; background: var(--warn); }
+  .ticks { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+  .chip { font-size: 13px; padding: 3px 10px; }
+  .chip .x { color: var(--muted); margin-left: 6px; }
+  #status { font-size: 13px; }
+  .phase { font-weight: 600; }
+  table { border-collapse: collapse; font-size: 13px; }
+  td { padding: 2px 14px 2px 0; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="row" style="justify-content: space-between">
+    <div>
+      <h1>NEMCast replay</h1>
+      <div class="lbl" id="runinfo">No run yet</div>
+    </div>
+    <div id="status" class="lbl"></div>
+  </div>
+
+  <div class="sec row" style="gap: 14px; align-items: flex-end">
+    <div><div class="lbl">From</div><input type="datetime-local" id="from" value="2026-06-21T00:00"></div>
+    <div><div class="lbl">To</div><input type="datetime-local" id="to" value="2026-06-23T00:00"></div>
+    <div><div class="lbl">Lookback (days)</div><input type="number" id="lookback" value="30" min="1" max="90" style="width: 80px"></div>
+    <button onclick="newRun()">Start new run</button>
+  </div>
+
+  <div class="sec">
+    <div class="row" style="justify-content: space-between; align-items: baseline">
+      <span id="clock">–</span>
+      <span class="lbl" id="front"></span>
+    </div>
+    <div id="bar" onclick="scrub(event)">
+      <div class="track"></div><div class="buf" id="buf"></div><div class="play" id="play"></div>
+      <div id="bms"></div><div id="knob"></div>
+    </div>
+    <div class="ticks"><span id="t0"></span><span id="t1"></span><span id="t2"></span></div>
+
+    <div class="row" style="margin-top: 12px">
+      <button class="big" title="Back 5 min" onclick="cmd({cmd:'step', n:-1})">&#9198;</button>
+      <button class="big" id="pp" onclick="togglePlay()">&#9654;</button>
+      <button class="big" title="Forward 5 min" onclick="cmd({cmd:'step', n:1})">&#9197;</button>
+      <span class="lbl" style="margin-left: 10px">Speed</span>
+      <span id="speeds"></span>
+      <span class="lbl" style="margin-left: 10px">Jump to</span>
+      <input type="datetime-local" id="jt" style="width: 200px">
+      <button onclick="jumpTo()">Go</button>
+    </div>
+    <div class="row" style="margin-top: 10px">
+      <label class="lbl"><input type="checkbox" id="buffer" onchange="cmd({cmd:'buffer', on:this.checked})">
+        Buffer ahead (send the whole period in the background, so every jump is instant)</label>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="row" style="justify-content: space-between">
+      <span class="lbl">Bookmarks</span>
+      <span class="row"><input id="bmname" placeholder="SA morning spike" style="width: 200px">
+        <button onclick="addBookmark()">Add at the cursor</button></span>
+    </div>
+    <div class="row" id="bmlist" style="margin-top: 8px"></div>
+  </div>
+
+  <div class="sec row" style="justify-content: space-between; align-items: flex-start">
+    <div><div class="lbl">Rows in this run</div><table id="counts"></table></div>
+    <div class="lbl" style="max-width: 360px">Going back is instant: the dashboard shows an earlier time from data
+      already sent. Going forward past the sent part sends the gap at full speed first.</div>
+  </div>
+</div>
+
+<script>
+let S = null;
+const SPEEDS = [1, 10, 60, 300, 3000];
+
+function P(s) { return s ? new Date(s.replace(' ', 'T')) : null; }   // NEM time strings, shown as is
+function fmt(d) { return d ? d.toLocaleString('en-AU', {day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false}) : '–'; }
+function iso(d) { const z = n => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())} ${z(d.getHours())}:${z(d.getMinutes())}:00`; }
+
+async function cmd(body) {
+  const r = await fetch('/api/cmd', {method: 'POST', body: JSON.stringify(body)});
+  const j = await r.json();
+  if (j.error) alert(j.error); else render(j);
+}
+function newRun() {
+  const f = document.getElementById('from').value, t = document.getElementById('to').value;
+  if (!f || !t) return alert('Pick a start and an end');
+  cmd({cmd: 'new_run', start: f.replace('T', ' '), end: t.replace('T', ' '),
+       lookback_days: +document.getElementById('lookback').value || 30});
+}
+function togglePlay() { cmd({cmd: S && S.playing ? 'pause' : 'play'}); }
+function jumpTo() { const v = document.getElementById('jt').value; if (v) cmd({cmd: 'jump', time: v.replace('T', ' ')}); }
+function scrub(e) {
+  if (!S || !S.start) return;
+  const r = document.getElementById('bar').getBoundingClientRect();
+  const a = P(S.start).getTime(), b = P(S.end).getTime();
+  cmd({cmd: 'jump', time: iso(new Date(a + (e.clientX - r.left) / r.width * (b - a)))});
+}
+function addBookmark() {
+  const n = document.getElementById('bmname').value.trim();
+  if (!n) return alert('Give the bookmark a name');
+  cmd({cmd: 'bookmark_add', name: n}); document.getElementById('bmname').value = '';
+}
+
+function render(s) {
+  S = s;
+  document.getElementById('runinfo').textContent = s.run_id
+    ? `Run ${s.run_id} · ${s.start} → ${s.end} · sink: ${s.sink}` : `No run yet · sink: ${s.sink}`;
+  const col = {error: 'var(--err)', 'catching up': 'var(--warn)', loading: 'var(--warn)', lookback: 'var(--warn)'}[s.phase] || 'var(--ok)';
+  document.getElementById('status').innerHTML =
+    `<span class="phase" style="color:${col}">${s.phase}</span> ${s.message ? '· ' + s.message : ''}` +
+    (s.total ? `<br>${s.sent.toLocaleString()} / ${s.total.toLocaleString()} rows sent` : '');
+  document.getElementById('pp').innerHTML = s.playing ? '&#10074;&#10074;' : '&#9654;';
+  document.getElementById('buffer').checked = s.buffer_ahead;
+  const sp = document.getElementById('speeds'); sp.innerHTML = '';
+  SPEEDS.forEach(v => { const b = document.createElement('button'); b.className = 'chip' + (s.speed === v ? ' on' : '');
+    b.textContent = v + '×'; b.onclick = () => cmd({cmd: 'speed', value: v}); sp.appendChild(b); });
+
+  const bl = document.getElementById('bmlist'); bl.innerHTML = '';
+  const marks = document.getElementById('bms'); marks.innerHTML = '';
+  (s.bookmarks || []).forEach(m => {
+    const b = document.createElement('button'); b.className = 'chip';
+    b.innerHTML = `${m.name} <span class="lbl">${m.time.slice(5, 16)}</span><span class="x" title="Delete">×</span>`;
+    b.onclick = e => { if (e.target.classList.contains('x')) cmd({cmd: 'bookmark_del', name: m.name});
+                       else cmd({cmd: 'jump', time: m.time}); };
+    bl.appendChild(b);
+  });
+
+  const c = document.getElementById('counts');
+  c.innerHTML = Object.entries(s.counts || {}).map(([k, v]) => `<tr><td>${k}</td><td class="n">${v.toLocaleString()}</td></tr>`).join('');
+
+  if (!s.start) return;
+  const a = P(s.start).getTime(), b = P(s.end).getTime(), pct = d => Math.max(0, Math.min(100, (d.getTime() - a) / (b - a) * 100)) + '%';
+  document.getElementById('clock').textContent = fmt(P(s.cursor));
+  document.getElementById('front').textContent = `Sent up to ${fmt(P(s.frontier))} · dashboard shows ${fmt(P(s.view_time))}`;
+  document.getElementById('buf').style.width = pct(P(s.frontier));
+  document.getElementById('play').style.width = pct(P(s.cursor));
+  document.getElementById('knob').style.left = pct(P(s.cursor));
+  document.getElementById('t0').textContent = fmt(P(s.start));
+  document.getElementById('t1').textContent = fmt(new Date((a + b) / 2));
+  document.getElementById('t2').textContent = fmt(P(s.end));
+  (s.bookmarks || []).forEach(m => { const t = P(m.time).getTime(); if (t >= a && t <= b) {
+    const d = document.createElement('div'); d.className = 'bm'; d.title = m.name; d.style.left = pct(P(m.time)); marks.appendChild(d); } });
+}
+
+async function poll() {
+  try { render(await (await fetch('/api/state')).json()); } catch (e) {}
+  setTimeout(poll, 400);
+}
+poll();
+</script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+duid,station_name,region,reg_mw,location_source,lat,lon,site_name,match_score,match_method,ga_osm_distance_km
+ADPPV1,Adelaide Desalination Plant,SA1,24.75,osm_duid,-35.0996277,138.482704,relation/12798948,100.0,exact: DUID in OSM renewable energy catalogue,
+ADPPV2,Adelaide Desalination Plant,SA1,0.2,osm_duid,-35.0996277,138.482704,relation/12798948,100.0,exact: DUID in OSM renewable energy catalogue,
+ADPPV3,Adelaide Desalination Plant,SA1,0.02,osm_duid,-35.0996277,138.482704,relation/12798948,100.0,exact: DUID in OSM renewable energy catalogue,
+ALDGASF1,Aldoga Solar Farm ,QLD1,535.213,osm,-23.8141756,151.0581208,Aldoga Solar Farm,90.0,auto: name+capacity,
+AVLSF1,Avonlie Solar Farm,NSW1,254.1,osm,-34.9134452,146.5926128,Avonlie Solar Farm,99.3,auto: name+capacity,1.58
+BAKING1,Baking Board Solar Farm,QLD1,17.5,osm_duid,-26.7200637,150.5540418,way/948636951,100.0,exact: DUID in OSM renewable energy catalogue,
+BANN1,Bannerton Solar Park,VIC1,100.0,osm_duid,-34.6865391,142.7796722,way/723022474,100.0,exact: DUID in OSM renewable energy catalogue,0.11
+BARCSF1,Barcaldine Solar Farm,QLD1,20.0,osm_duid,-23.5479981,145.3187424,way/545959604,100.0,exact: DUID in OSM renewable energy catalogue,
+BERYLSF1,Beryl Solar Farm,NSW1,98.0,osm_duid,-32.3548399,149.4717426,way/948166814,100.0,exact: DUID in OSM renewable energy catalogue,1.24
+BLUEGSF1,Bluegrass Hybrid,QLD1,183.0,osm_duid,-26.6833759,150.5043841,way/1049633704,100.0,exact: DUID in OSM renewable energy catalogue,0.98
+BOWWPV1,Bolivar Waste Water Treatment Plant,SA1,8.25,osm_duid,-34.7720817,138.5798223,relation/12798958,100.0,exact: DUID in OSM renewable energy catalogue,
+BOMENSF1,Bomen Solar Farm,NSW1,121.0,osm_duid,-35.0475321,147.441094,relation/12774603,100.0,exact: DUID in OSM renewable energy catalogue,
+BRDDSF01,Broadsound Energy Park,QLD1,368.0,missing,,,,,,
+BROKENH1,Broken Hill Solar Plant,NSW1,53.76,osm_duid,-31.9873817,141.3927678,way/392513578,100.0,exact: DUID in OSM renewable energy catalogue,0.14
+BUSF1,Bundaberg Solar Farm,QLD1,101.0,missing,,,,,,
+BNGSF1,Bungala One Solar Farm,SA1,135.0,osm_duid,-32.4153986,137.8406287,way/635460074,100.0,exact: DUID in OSM renewable energy catalogue,0.65
+BNGSF2,Bungala Two Solar Farm,SA1,135.0,ga,-32.414537319999994,137.84749416,Bungala Solar Farm,100.0,human review,
+CESF1,Capital East Solar Farm,NSW1,0.205,osm_duid,-35.1808439,149.5474901,way/1049860681,100.0,exact: DUID in OSM renewable energy catalogue,
+CRWARP1,Carwarp Solar Farm,VIC1,186.0,missing,,,,,,
+CHILDSF1,Childers Solar Farm,QLD1,64.38,osm_duid,-25.3049033,152.4034401,way/948211610,100.0,exact: DUID in OSM renewable energy catalogue,1.36
+CBWWPV1,Christies Beach Wastewater Treatment Plant,SA1,2.75,osm,-35.1244555,138.4722932,Christies Beach Wastewater Treatment Plant Solar Farm,96.0,auto: name+capacity,
+CBWWPV2,Christies Beach Wastewater Treatment Plant,SA1,1.08,osm,-35.1244555,138.4722932,Christies Beach Wastewater Treatment Plant Solar Farm,96.0,auto: name+capacity,
+CLARESF1,Clare Solar Farm,QLD1,110.262,osm_duid,-19.8392699,147.2049419,way/949605278,100.0,exact: DUID in OSM renewable energy catalogue,0.59
+CLERMSF1,Clermont Solar Farm,QLD1,92.5,osm_duid,-22.8369109,147.5799303,relation/14010868,100.0,exact: DUID in OSM renewable energy catalogue,1.03
+COHUNSF1,Cohuna Solar Farm,VIC1,31.0,osm,-35.8868142,144.2178045,Cohuna Solar Farm,98.1,auto: name+capacity,
+COLEASF1,Coleambally Solar Farm,NSW1,180.0,osm_duid,-34.7571055,145.9342105,way/709100070,100.0,exact: DUID in OSM renewable energy catalogue,2.68
+CSPVPS1,Collinsville Solar PV Power Station,QLD1,42.0,osm_duid,-20.5420644,147.8076062,relation/12769144,100.0,exact: DUID in OSM renewable energy catalogue,0.11
+COLUMSF1,Columboola Solar Farm,QLD1,217.0,osm,-26.6318341,150.2965225,Columboola Solar Farm,94.9,auto: name+capacity,1.48
+CRWASF1,Corowa Solar Farm,NSW1,36.0,osm_duid,-35.980211,146.3595909,way/948950448,100.0,exact: DUID in OSM renewable energy catalogue,
+CUSF1,Culcairn Solar Farm,NSW1,466.0,osm,-35.7059665,146.9624109,Culcairn Solar Farm,95.0,auto: name+capacity,
+DDSF1,Darling Downs Solar Farm,QLD1,121.0,osm_duid,-27.1137854,150.8825906,way/752967933,100.0,exact: DUID in OSM renewable energy catalogue,1.35
+DARLSF1,Darlington Point Solar Farm,NSW1,324.0,osm_duid,-34.6492267,146.0631793,way/706999783,100.0,exact: DUID in OSM renewable energy catalogue,
+DAYDSF1,Daydream Solar Farm,QLD1,167.0,osm_duid,-20.4800342,147.7614985,relation/12771653,100.0,exact: DUID in OSM renewable energy catalogue,1.8
+EDENVSF1,Edenvale Solar Park,QLD1,180.0,osm,-26.9300363,150.5838467,Edenvale Solar Park,97.6,auto: name+capacity,0.23
+EMERASF1,Emerald Solar Park,QLD1,88.0,osm_duid,-23.5081789,148.125364,way/1049622407,100.0,exact: DUID in OSM renewable energy catalogue,0.95
+FINLYSF1,Finley Solar Farm,NSW1,162.36,osm_duid,-35.6499632,145.5051327,way/728782196,100.0,exact: DUID in OSM renewable energy catalogue,1.31
+GANGARR1,Gangarri Solar Farm,QLD1,162.0,osm_duid,-26.2670113,149.7483972,relation/15534280,100.0,exact: DUID in OSM renewable energy catalogue,1.61
+GANNSF1,Gannawarra Solar Farm,VIC1,55.0,osm_duid,-35.7291297,143.7831643,way/722260732,100.0,exact: DUID in OSM renewable energy catalogue,0.51
+GIRGSF,Girgarre Solar Farm,VIC1,93.31,osm,-36.4245996,144.9476187,Girgarre Solar Farm 1,85.6,auto: name+capacity,
+GESF1,Glenellen Solar Farm,NSW1,264.0,missing,,,,,,
+GLENSF1,Glenrowan Solar Farm,VIC1,126.0,ga,-36.49864474,146.13976941,Glenrowan West Solar Farm,100.0,human review,
+GLRWNSF1,Glenrowan West Solar Farm,VIC1,132.0,osm_duid,-36.4932068,146.1572525,relation/12769363,100.0,exact: DUID in OSM renewable energy catalogue,
+GOONSF1,Goonumbla Solar Farm,NSW1,85.0,osm_duid,-33.1100011,148.0905841,way/948343172,100.0,exact: DUID in OSM renewable energy catalogue,
+GOESF1,Goorambat East Solar Farm,VIC1,348.6,osm,-36.4342303,145.9232073,Goorambat East Ssolar Farm,100.0,human review,
+GRIFSF1,Griffith Solar Farm,NSW1,27.2,osm_duid,-34.3175815,146.1227047,relation/12770760,100.0,exact: DUID in OSM renewable energy catalogue,1.24
+GULLRSF1,Gullen Range Solar Farm,NSW1,10.0,osm_duid,-34.6096516,149.4759381,way/841600751,100.0,exact: DUID in OSM renewable energy catalogue,
+GNNDHSF1,Gunnedah Solar Farm,NSW1,144.0,osm_duid,-30.9390584,150.3420751,way/953626573,100.0,exact: DUID in OSM renewable energy catalogue,1.36
+GUSF1,Gunsynd Solar Farm,QLD1,122.775,missing,,,,,,
+HAMISF1,Hamilton Solar Farm,QLD1,57.5,osm_duid,-20.4965818,147.7390494,relation/12771652,100.0,exact: DUID in OSM renewable energy catalogue,3.06
+HVWWPV1,Happy Valley Water Treatment Plant,SA1,11.0,missing,,,,,,
+HAUGHT11,Haughton Solar Farm Stage 1,QLD1,132.0,osm_duid,-19.7485443,147.0491996,way/949429977,100.0,exact: DUID in OSM renewable energy catalogue,0.66
+HAYMSF1,Hayman Solar Farm,QLD1,57.75,osm_duid,-20.509522,147.756308,way/948424266,100.0,exact: DUID in OSM renewable energy catalogue,2.56
+HILLSTN1,Hillston Sun Farm ,NSW1,110.0,osm_duid,-33.5340092,145.5223922,way/954204783,100.0,exact: DUID in OSM renewable energy catalogue,
+FULSF1,Horsham Renewable Energy Park,VIC1,100.0,missing,,,,,,
+HUGSF1,Hughenden Solar Farm,QLD1,20.97,osm_duid,-20.8549932,144.1860603,way/949579598,100.0,exact: DUID in OSM renewable energy catalogue,
+JEMALNG1,Jemalong Solar Project,NSW1,55.0,osm_duid,-33.4055355,147.6444039,relation/12627476,100.0,exact: DUID in OSM renewable energy catalogue,
+JUNEESF1,Junee Solar Farm,NSW1,36.0,osm_duid,-34.8139741,147.571545,way/1049653087,100.0,exact: DUID in OSM renewable energy catalogue,
+KARSF1,Karadoc Solar Farm,VIC1,104.0,osm_duid,-34.410302,142.2489536,way/948942301,100.0,exact: DUID in OSM renewable energy catalogue,0.64
+KEPSF1,Kennedy Energy Park,QLD1,16.0,osm_duid,-20.8749066,144.4204837,way/949583032,100.0,exact: DUID in OSM renewable energy catalogue,
+KERNGSP1,Kerang Solar Plant,VIC1,37.0,osm,-35.7772141,143.941261,Kerang Green Switch Solar Power,100.0,human review,
+KIAMSF1,Kiamal Solar Farm,VIC1,239.0,osm_duid,-35.0214842,142.29806,way/948954306,100.0,exact: DUID in OSM renewable energy catalogue,0.98
+KSP1,Kidston Solar Project Phase One,QLD1,50.0,osm_duid,-18.8895189,144.1422967,way/798877583,100.0,exact: DUID in OSM renewable energy catalogue,
+KINGASF1,Kingaroy Solar Farm,QLD1,47.0,osm,-26.5389739,151.8822312,Kingaroy Solar Farm,90.0,auto: name+capacity,
+LANCSF1,Lancaster Solar Farm,VIC1,94.0,missing,,,,,,
+LILYSF1,Lilyvale Solar Farm,QLD1,118.0,osm_duid,-23.0841069,148.4262915,way/948582471,100.0,exact: DUID in OSM renewable energy catalogue,1.35
+LIMOSF11,Limondale Solar Farm 1,NSW1,275.0,osm_duid,-34.7710283,143.5016614,way/710073323,100.0,exact: DUID in OSM renewable energy catalogue,
+LIMOSF21,Limondale Solar Farm 2,NSW1,38.0,osm,-34.7710283,143.5016614,Limondale Solar Farm,100.0,human review,1.16
+LRSF1,Longreach Solar Farm,QLD1,17.0,osm_duid,-23.4465521,144.3591484,way/949567927,100.0,exact: DUID in OSM renewable energy catalogue,
+MANSLR1,Manildra solar Farm,NSW1,50.0,osm_duid,-33.1735929,148.7193094,way/948165030,100.0,exact: DUID in OSM renewable energy catalogue,0.12
+MAPS2PV1,"Mannum - Adelaide Pipeline Pumping Station No 2, PV Units 1-6",SA1,16.5,osm_duid,-34.8610825,139.1671821,way/961616613,100.0,exact: DUID in OSM renewable energy catalogue,
+MAPS3PV1,"Mannum - Adelaide Pipeline Pumping Station No 3, PV Units 1-6",SA1,16.5,missing,,,,,,
+MANNSF2,Mannum 2 Solar Farm,SA1,37.0,osm,-34.8610825,139.1671821,Mannum PPS.2 solar farm,100.0,human review,
+MARYRSF1,Maryrorough Solar Farm,QLD1,33.0,osm_duid,-27.7081714,151.5462499,way/948385222,100.0,exact: DUID in OSM renewable energy catalogue,
+METZSF1,Metz Solar Farm,NSW1,135.0,osm_duid,-30.5222776,151.8701112,way/1053236617,100.0,exact: DUID in OSM renewable energy catalogue,1.51
+MIDDLSF1,Middlemount Solar Farm,QLD1,30.0,osm_duid,-22.8235488,148.7189791,way/948338587,100.0,exact: DUID in OSM renewable energy catalogue,
+MOKOSF1,Mokoan Solar Farm,VIC1,58.0,osm,-36.4851796,146.1190216,Mokoan Solar Farm,100.0,auto: name+capacity,1.2
+MOLNGSF1,Molong Solar Farm,NSW1,36.0,osm_duid,-33.0898106,148.9121968,way/948634829,100.0,exact: DUID in OSM renewable energy catalogue,
+MOREESF1,Moree Solar Farm,NSW1,57.064,osm_duid,-29.5686141,149.8664035,way/658931246,100.0,exact: DUID in OSM renewable energy catalogue,0.69
+MWPS1PV1,Morgan-Whyalla Pipeline Pumping Station No 1,SA1,5.5,osm_duid,-34.0182465,139.6792933,way/1049854169,100.0,exact: DUID in OSM renewable energy catalogue,
+MWPS2PV1,Morgan-Whyalla Pipeline Pumping Station No 2,SA1,5.5,osm_duid,-33.9686671,139.4290793,way/1344906488,100.0,exact: DUID in OSM renewable energy catalogue,
+MWPS3PV1,Morgan-Whyalla Pipeline Pumping Station No 3,SA1,7.5,osm_duid,-33.9735697,139.1934863,way/983912336,100.0,exact: DUID in OSM renewable energy catalogue,
+MWPS4PV1,Morgan-Whyalla Pipeline Pumping Station No 4,SA1,5.5,osm_duid,-33.9616886,139.0520722,way/983918316,100.0,exact: DUID in OSM renewable energy catalogue,
+MOUSF1,Moura Solar Farm,QLD1,99.0,osm,-24.5167959,150.0857267,Moura Solar Farm,98.0,auto: name+capacity,1.12
+MLSP1,Mugga Lane Solar Park,NSW1,12.0,osm,-35.3998818,149.1460065,Mugga Lane Solar Farm,98.5,auto: name+capacity,0.11
+MULWASF1,Mulwala Solar Farm,NSW1,31.0,missing,,,,,,
+MUCRKSF1,Munna Creek Solar Farm,QLD1,154.0,osm,-25.8748926,152.4353535,Munna Creek Solar Farm,95.6,auto: name+capacity,
+MBPS2PV1,Murray Bridge-Onkaparinga Pipeline Pumping Station No 2,SA1,13.75,osm_duid,-35.0968436,139.2095344,way/949715785,100.0,exact: DUID in OSM renewable energy catalogue,
+NASF1,Narromine Solar Farm,NSW1,10.0,osm_duid,-32.2201974,148.2548919,way/881601318,100.0,exact: DUID in OSM renewable energy catalogue,
+NEVERSF1,Nevertire Solar Farm,NSW1,132.0,osm_duid,-31.8223632,147.7027627,way/948343956,100.0,exact: DUID in OSM renewable energy catalogue,0.75
+NEWENSF1,New England Solar Farm,NSW1,235.0,osm,-30.6145168,151.5999398,New England Solar Farm,97.0,auto: name+capacity,2.1
+NEWENSF2,New England Solar Farm,NSW1,235.0,osm,-30.6145168,151.5999398,New England Solar Farm,97.0,auto: name+capacity,2.1
+NUMURSF1,Numurkah Solar Farm,VIC1,112.0,osm_duid,-36.1599165,145.4770342,relation/12771291,100.0,exact: DUID in OSM renewable energy catalogue,0.23
+NYNGAN1,Nyngan Solar Plant,NSW1,102.141,osm_duid,-31.5554905,147.0862012,way/392445480,100.0,exact: DUID in OSM renewable energy catalogue,0.32
+OAKEY1SF,Oakey 1 Solar Farm,QLD1,30.0,osm_duid,-27.4110453,151.652095,way/800721964,100.0,exact: DUID in OSM renewable energy catalogue,
+OAKEY2SF,Oakey 2 Solar Farm,QLD1,65.0,osm,-27.4110453,151.652095,Oakey Solar Farm,100.0,human review,
+PARSF1,Parkes Solar Farm,NSW1,55.0,osm_duid,-33.1167198,148.079284,way/658933071,100.0,exact: DUID in OSM renewable energy catalogue,1.61
+PAREPS1,Port Augusta Renewable Energy Park,SA1,99.0,osm,-32.5572169,137.8589026,Port Augusta Renewable Energy Park Solar Farm,98.5,auto: name+capacity,
+QPSFB1,Quorn Park Solar Hybrid,NSW1,96.0,osm,-33.0795981,148.0902894,Quorn Park Solar Farm,100.0,human review,
+RRSF1,Ross River Solar Farm,QLD1,128.0,osm_duid,-19.4236589,146.7143534,way/910004403,100.0,exact: DUID in OSM renewable energy catalogue,1.37
+ROYALLA1,Royalla Solar Farm,NSW1,20.0,osm_duid,-35.489885,149.1430223,way/480673864,100.0,exact: DUID in OSM renewable energy catalogue,0.05
+RUGBYR1,Rugby Run Solar Farm,QLD1,83.0,osm_duid,-22.1364836,147.9288355,relation/12352856,100.0,exact: DUID in OSM renewable energy catalogue,1.13
+SEBSF1,Sebastopol Solar Farm,NSW1,110.0,osm_duid,-34.6099831,147.5592039,way/958397278,100.0,exact: DUID in OSM renewable energy catalogue,
+SKSF1,South Keswick Solar Farm,NSW1,15.0,osm_duid,-32.2729058,148.6586267,way/881597200,100.0,exact: DUID in OSM renewable energy catalogue,
+STUBSF1,Stubbo Solar Farm 1,NSW1,255.0,osm,-32.2459754,149.5788373,Stubbo Solar Farm,100.0,human review,
+STUBSF2,Stubbo Solar Farm 2,NSW1,248.0,osm,-32.2459754,149.5788373,Stubbo Solar Farm,100.0,human review,
+SMCSF1,Sun Metals Solar Farm,QLD1,143.0,osm_duid,-19.3316898,146.880498,relation/12797548,100.0,exact: DUID in OSM renewable energy catalogue,0.94
+SUNRSF1,SUNRAYSIA SF,NSW1,228.0,osm_duid,-34.8043837,143.4901118,way/710054263,100.0,exact: DUID in OSM renewable energy catalogue,2.36
+SUNTPSF1,Suntop Solar Farm,NSW1,175.0,osm_duid,-32.581824,148.8271836,way/948170857,100.0,exact: DUID in OSM renewable energy catalogue,0.61
+SRSF1,Susan River Solar Farm,QLD1,85.26,osm_duid,-25.4206177,152.7407314,way/948214325,100.0,exact: DUID in OSM renewable energy catalogue,0.42
+TB2SF1,Tailem Bend 2 Hybrid Renewable Power Station,SA1,105.0,osm,-35.2715626,139.485948,Tailem Bend Solar Power Project,100.0,human review,0.25
+TBSF1,Tailem Bend Solar Project 1,SA1,108.0,osm_duid,-35.2715626,139.485948,way/708047845,100.0,exact: DUID in OSM renewable energy catalogue,
+VALDORA1,Valdora Solar Farm,QLD1,15.0,osm_duid,-26.5601115,153.0256169,way/765593194,100.0,exact: DUID in OSM renewable energy catalogue,
+WAGGNSF1,Wagga North Solar Farm,NSW1,55.0,osm_duid,-35.0708705,147.4392451,way/948711059,100.0,exact: DUID in OSM renewable energy catalogue,
+WLWLSF1,Walla Walla Solar Farm 1,NSW1,201.6,osm,-35.7481068,146.9656769,Walla Walla Solar Farm,100.0,human review,
+WLWLSF2,Walla Walla Solar Farm 2,NSW1,201.6,ga,-35.738696239999996,146.94593725,Walla Walla Solar Farm,100.0,human review,
+WANDSF1,Wandoan Solar Farm,QLD1,159.0,ga,-26.26158762,149.76672281999998,Wandoan South Solar,100.0,human review,
+WANDSF2,Wandoan Solar Farm,QLD1,310.0,ga,-26.26158762,149.76672281999998,Wandoan South Solar,100.0,human review,
+WNSF1,Wangaratta Solar Farm,VIC1,26.4,osm,-36.3244301,146.3655984,Wangaratta Solar Farm,93.9,auto: name+capacity,
+WARWSF1,Warwick Solar Farm 1 ,QLD1,39.0,osm_duid,-28.1833532,152.0712599,way/1020772874,100.0,exact: DUID in OSM renewable energy catalogue,
+WARWSF2,Warwick Solar Farm 2,QLD1,39.0,osm,-28.1833532,152.0712599,Warwick Solar Farm,100.0,human review,
+WELNSF1,Wellington North Solar Farm,NSW1,436.0,osm,-32.4966434,148.9574508,Wellington North Solar Farm,90.0,auto: name+capacity,
+WELLSF1,Wellington Solar Farm ,NSW1,216.0,osm_duid,-32.5154765,148.9552621,relation/12789236,100.0,exact: DUID in OSM renewable energy catalogue,
+WEMENSF1,Wemen Solar Farm,VIC1,97.5,osm_duid,-34.797409,142.5468508,relation/10040373,100.0,exact: DUID in OSM renewable energy catalogue,1.14
+WSTWYSF1,West Wyalong Solar Farm,NSW1,105.0,osm,-33.809558,147.3249433,West Wyalong Solar Farm,99.6,auto: name+capacity,
+WDGPH1,Western Downs GPH,QLD1,501.0,osm,-26.9566995,150.6792061,Western Downs Green Power Hub,100.0,human review,1.52
+WRSF1,White Rock Solar Farm,NSW1,22.0,osm_duid,-29.7642547,151.5530784,way/698045659,100.0,exact: DUID in OSM renewable energy catalogue,
+WHITSF1,Whitsunday Solar Farm,QLD1,57.5,osm_duid,-20.4927796,147.7566991,way/948424270,100.0,exact: DUID in OSM renewable energy catalogue,0.93
+WINNSF1,Winton North Solar Farm,VIC1,130.0,ga,-36.49621907,146.13116549,Winton Solar Farm,100.0,human review,
+WINTSF1,Winton Solar Farm,VIC1,107.0,osm_duid,-36.50417,146.1244958,way/948218698,100.0,exact: DUID in OSM renewable energy catalogue,
+WOLARSF1,Wollar Solar Farm,NSW1,324.0,osm,-32.4185777,149.9371971,Wollar Solar Farm,97.3,auto: name+capacity,1.24
+WOOLGSF1,Woolooga Solar Farm,QLD1,222.5,osm,-26.0759824,152.4354662,Woolooga Solar Farm,95.8,auto: name+capacity,
+WUNUSF1,Wunghnu Solar Farm,VIC1,93.5,osm,-36.1644374,145.3935262,Wunghnu Solar Farm,90.0,auto: name+capacity,
+WYASF1,Wyalong Solar Farm,NSW1,62.0,osm,-33.888486,147.314824,Wyalong Solar Farm,96.5,auto: name+capacity,9.01
+YARANSF1,Yarranlea Solar Farm,QLD1,121.0,osm_duid,-27.7094904,151.5324003,relation/12771217,100.0,exact: DUID in OSM renewable energy catalogue,
+YATSF1,Yatpool Solar Farm,VIC1,94.0,osm_duid,-34.3964493,142.1737615,way/948341077,100.0,exact: DUID in OSM renewable energy catalogue,1.02

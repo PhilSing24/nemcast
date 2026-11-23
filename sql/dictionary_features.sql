@@ -62,12 +62,12 @@ INSERT INTO nemcast.data_dictionary VALUES
 ('features', 'ev_load_bid_ratio', 'feature', 'ratio', 'Available load divided by demand. Storage capacity relative to the market it sits in — the scale-free version of the battery build-out.'),
 
 -- ---------------------------------------------------------------- lags
-('features', 'spike_yesterday',    'feature', '',      'Did the previous trading day spike? It ended at 04:00 this morning, so it is known at the 20:00 decision point. Daily spike autocorrelation runs 0.28 to 0.42 at lag 1 — heatwaves and windless periods last days.'),
-('features', 'max_rrp_yesterday',  'feature', '$/MWh', 'Yesterdays highest price. The continuous version of the above.'),
-('features', 'demand_yesterday',   'feature', 'MW',    'Yesterdays peak demand. Actual, not forecast — a dispatch output, safe only because it is lagged.'),
-('features', 'margin_yesterday',   'feature', 'MW',    'Yesterdays tightest margin.'),
-('features', 'spike_count_7d',     'feature', 'count', 'Spike days in the previous seven, excluding today. Captures a run of hot or windless weather rather than a single day.'),
-('features', 'max_rrp_7d',         'feature', '$/MWh', 'Highest price in the previous seven days, excluding today.'),
+('features', 'spike_lag2',         'feature', '',      'Did trading day T-2 spike? The latest complete day at the 20:00 decision point — T-1 is still running until 04:00 on T, with its evening peak to come. Daily spikes autocorrelate at 0.28 to 0.42.'),
+('features', 'max_rrp_lag2',       'feature', '$/MWh', 'Highest price on day T-2.'),
+('features', 'demand_lag2',        'feature', 'MW',    'Peak demand on day T-2. Actual, not forecast — a dispatch output, safe only because it is lagged.'),
+('features', 'margin_lag2',        'feature', 'MW',    'Tightest margin on day T-2.'),
+('features', 'spike_count_7d',     'feature', 'count', 'Spike days from T-8 to T-2 — the seven complete days before the decision point. Captures a run of hot or windless weather rather than a single day.'),
+('features', 'max_rrp_7d',         'feature', '$/MWh', 'Highest price from T-8 to T-2.'),
 
 -- ---------------------------------------------------------------- calendar
 ('features', 'dow',        'feature', '', 'Day of week, 1 = Monday. Demand shape differs on weekends.'),

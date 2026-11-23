@@ -10,6 +10,13 @@ services:
   ingest:
     build: .
     command: ["python", "api/scheduler.py"]
+    environment:
+      # Unset means ingest-only: the scheduler skips the S3 delivery rather
+      # than failing, so this still runs on a machine with no credentials.
+      NEMCAST_S3_BUCKET: ${NEMCAST_S3_BUCKET:-}
+      AWS_REGION: ${AWS_REGION:-ap-southeast-2}
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
     volumes:
       - ./data/warehouse:/app/data/warehouse
     restart: unless-stopped

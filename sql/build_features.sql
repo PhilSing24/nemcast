@@ -24,6 +24,8 @@
 --   04:05 on D+1 — a horizon of 8 to 32 hours.
 
 
+SET join_use_nulls = 1;
+
 -- ============================================================ layer 1
 -- Cleanup only. Same grain as the raw tables, three rules applied once: keep the
 -- pricing run, prefer the authoritative source, attach the trading day.
@@ -147,21 +149,24 @@ GROUP BY regionid, trading_day;
 
 
 -- Rolling persistence. Daily spike autocorrelation runs 0.28 to 0.42 at lag 1 —
--- heatwaves and windless periods last days — so this is real signal, and it is
--- known at the decision point.
+-- heatwaves and windless periods last days — so this is real signal.
 --
--- The window excludes the current row: including today would leak the answer.
+-- The window ends two days back, not one. At 20:00 before trading day T, day T-1
+-- is still running: its evening peak, when spikes happen, has not come yet. Using
+-- T-1 would hand the model hours that have not happened at decision time.
+--
+-- RANGE over the day number, not ROWS, so a missing day cannot shift the window.
 CREATE OR REPLACE VIEW nemcast.v_persistence AS
 SELECT
     regionid,
     trading_day,
     sum(spike) OVER (
-        PARTITION BY regionid ORDER BY trading_day
-        ROWS BETWEEN 7 PRECEDING AND 1 PRECEDING
+        PARTITION BY regionid ORDER BY toUInt32(trading_day)
+        RANGE BETWEEN 8 PRECEDING AND 2 PRECEDING
     ) AS spike_count_7d,
     max(actual_max_rrp) OVER (
-        PARTITION BY regionid ORDER BY trading_day
-        ROWS BETWEEN 7 PRECEDING AND 1 PRECEDING
+        PARTITION BY regionid ORDER BY toUInt32(trading_day)
+        RANGE BETWEEN 8 PRECEDING AND 2 PRECEDING
     ) AS max_rrp_7d
 FROM nemcast.v_daily_outcome;
 
@@ -197,7 +202,8 @@ FROM
     SELECT
         *,
         row_number() OVER (
-            PARTITION BY regionid, datetime ORDER BY known_at DESC
+            PARTITION BY regionid, datetime
+            ORDER BY coalesce(known_at, run_datetime - INTERVAL 30 MINUTE) DESC
         ) AS recency
     FROM nemcast.v_forecast
     -- coalesce because known_at is null for part of 2024: nemseer did not
@@ -237,7 +243,8 @@ FROM
     SELECT
         *,
         row_number() OVER (
-            PARTITION BY regionid, datetime ORDER BY known_at DESC
+            PARTITION BY regionid, datetime
+            ORDER BY coalesce(known_at, run_datetime - INTERVAL 30 MINUTE) DESC
         ) AS recency
     FROM nemcast.v_forecast
     WHERE coalesce(known_at, run_datetime - INTERVAL 30 MINUTE)
@@ -307,14 +314,14 @@ SELECT
     e.ev_mean_wind  / nullIf(e.ev_mean_demand, 0)   AS ev_wind_ratio,
     e.ev_mean_load_bid / nullIf(e.ev_mean_demand, 0) AS ev_load_bid_ratio,
 
-    -- yesterday. The previous trading day ended at 04:00 this morning, so it is
-    -- known at the 20:00 decision point.
-    y.spike                 AS spike_yesterday,
-    y.actual_max_rrp        AS max_rrp_yesterday,
-    a.actual_max_demand     AS demand_yesterday,
-    a.actual_min_margin     AS margin_yesterday,
+    -- two days back. The latest complete day at 20:00 before T is T-2: it ended at
+    -- 04:00 that morning. T-1 is still running until 04:00 on T.
+    y.spike                 AS spike_lag2,
+    y.actual_max_rrp        AS max_rrp_lag2,
+    a.actual_max_demand     AS demand_lag2,
+    a.actual_min_margin     AS margin_lag2,
 
-    -- the last week
+    -- the seven complete days before that decision point, T-8 to T-2
     p.spike_count_7d,
     p.max_rrp_7d,
 
@@ -332,9 +339,9 @@ INNER JOIN nemcast.v_forecast_2000 AS e
 INNER JOIN nemcast.v_forecast_1300 AS f
         ON o.regionid = f.regionid AND o.trading_day = f.trading_day
 LEFT  JOIN nemcast.v_daily_outcome AS y
-        ON o.regionid = y.regionid AND y.trading_day = o.trading_day - 1
+        ON o.regionid = y.regionid AND y.trading_day = o.trading_day - 2
 LEFT  JOIN nemcast.v_daily_state AS a
-        ON o.regionid = a.regionid AND a.trading_day = o.trading_day - 1
+        ON o.regionid = a.regionid AND a.trading_day = o.trading_day - 2
 LEFT  JOIN nemcast.v_persistence AS p
         ON o.regionid = p.regionid AND p.trading_day = o.trading_day;
 
@@ -404,7 +411,7 @@ ORDER BY year;
 SELECT 'null features — a null here means a lag or join found nothing' AS check;
 
 SELECT
-    countIf(spike_yesterday IS NULL)    AS no_yesterday,
+    countIf(spike_lag2 IS NULL)         AS no_lag2,
     countIf(spike_count_7d IS NULL)     AS no_7d,
     countIf(fc_max_rrp IS NULL)         AS no_1300_forecast,
     countIf(ev_max_rrp IS NULL)         AS no_2000_forecast,

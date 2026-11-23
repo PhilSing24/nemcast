@@ -1,0 +1,217 @@
+region,aemo_name,aemo_mw,site_id,site_name,site_mw,score
+VIC1,Winton Solar Farm,107.0,430,Winton Solar Farm,106.0,99.8
+NSW1,West Wyalong Solar Farm,105.0,423,West Wyalong Solar Farm,107.0,99.6
+VIC1,Glenrowan West Solar Farm,132.0,14,Glenrowan West Solar Farm,110.0,96.7
+SA1,Tailem Bend Solar Project 1,108.0,367,Tailem Bend Solar Farm,95.0,94.3
+NSW1,Limondale Solar Farm 1,275.0,426,Limondale Solar Farm,313.0,93.6
+NSW1,Walla Walla Solar Farm 1,201.6,7,Walla Walla Solar Farm,300.0,90.1
+VIC1,Winton Solar Farm,107.0,387,Bannerton Solar Farm,88.0,59.1
+QLD1,Woolooga Solar Farm,222.5,415,Columboola Solar Farm,162.0,59.0
+NSW1,Jemalong Solar Project,55.0,423,West Wyalong Solar Farm,107.0,58.3
+QLD1,Middlemount Solar Farm,30.0,365,Clermont Solar Farm,100.0,56.5
+VIC1,Kerang Solar Plant,37.0,1,Mokoan Solar Farm,46.0,56.1
+NSW1,Mulwala Solar Farm,31.0,380,Manildra Solar Farm,46.0,56.1
+NSW1,Walla Walla Solar Farm 1,201.6,5,Wollar Solar Farm,280.0,55.9
+NSW1,Sebastopol Solar Farm,110.0,422,Suntop Solar Farm,150.0,54.7
+NSW1,Bomen Solar Farm,121.0,418,Metz Solar Farm,115.0,54.6
+VIC1,Wunghnu Solar Farm,93.5,430,Winton Solar Farm,106.0,54.6
+VIC1,Lancaster Solar Farm,94.0,387,Bannerton Solar Farm,88.0,54.3
+QLD1,Yarranlea Solar Farm,121.0,364,Lilydale Solar Farm,100.0,54.2
+NSW1,White Rock Solar Farm,22.0,318,Broken Hill Solar Plant,53.0,54.0
+NSW1,Limondale Solar Farm 1,275.0,424,Avonlie,245.0,53.4
+QLD1,Yarranlea Solar Farm,121.0,362,Clare Solar Farm,130.0,52.9
+NSW1,Glenellen Solar Farm,264.0,426,Limondale Solar Farm,313.0,52.4
+VIC1,Lancaster Solar Farm,94.0,14,Glenrowan West Solar Farm,110.0,51.9
+NSW1,Gullen Range Solar Farm,10.0,410,New England Solar Farm,,51.7
+NSW1,Mulwala Solar Farm,31.0,7,Walla Walla Solar Farm,300.0,51.0
+QLD1,Middlemount Solar Farm,30.0,393,Hamilton Solar Farm,69.0,50.8
+VIC1,Wangaratta Solar Farm,26.4,374,Gannawarra Solar Farm,50.0,50.6
+NSW1,Bomen Solar Farm,121.0,421,Beryl Solar Farm,111.0,50.3
+NSW1,Limondale Solar Farm 1,275.0,425,Finley Solar Farm,162.4,49.5
+QLD1,Kingaroy Solar Farm,47.0,392,Whitsunday Solar Farm,69.0,49.2
+QLD1,Bundaberg Solar Farm,101.0,4,Bluegrass Solar Farm,148.0,49.2
+QLD1,Munna Creek Solar Farm,154.0,416,Edenvale Solar Farm,204.0,48.8
+NSW1,Bomen Solar Farm,121.0,318,Broken Hill Solar Plant,53.0,48.8
+QLD1,Munna Creek Solar Farm,154.0,414,Susan River Solar Farm,95.0,48.7
+QLD1,Valdora Solar Farm,15.0,359,Daydream Solar Farm,50.0,48.7
+NSW1,Glenellen Solar Farm,264.0,424,Avonlie,245.0,48.6
+VIC1,Winton Solar Farm,107.0,388,Wemen Solar Farm,110.0,48.5
+NSW1,Sebastopol Solar Farm,110.0,423,West Wyalong Solar Farm,107.0,48.5
+NSW1,Gullen Range Solar Farm,10.0,337,Liddell Solar Thermal,9.3,48.2
+QLD1,Yarranlea Solar Farm,121.0,12,Gangarri Solar Farm,120.0,48.1
+QLD1,Bundaberg Solar Farm,101.0,364,Lilydale Solar Farm,100.0,48.0
+NSW1,Corowa Solar Farm,36.0,346,Royalla Solar Farm,20.0,48.0
+QLD1,Kingaroy Solar Farm,47.0,12,Gangarri Solar Farm,120.0,47.8
+NSW1,Wellington Solar Farm ,216.0,426,Limondale Solar Farm,313.0,47.5
+QLD1,Bundaberg Solar Farm,101.0,360,Darling Downs Solar Farm,110.0,47.5
+NSW1,West Wyalong Solar Farm,105.0,421,Beryl Solar Farm,111.0,47.2
+NSW1,Mulwala Solar Farm,31.0,346,Royalla Solar Farm,20.0,47.2
+QLD1,Munna Creek Solar Farm,154.0,362,Clare Solar Farm,130.0,46.9
+NSW1,Jemalong Solar Project,55.0,380,Manildra Solar Farm,46.0,46.7
+NSW1,Stubbo Solar Farm 2,248.0,422,Suntop Solar Farm,150.0,46.4
+QLD1,Hughenden Solar Farm,20.97,401,Wandoan South Solar,,46.4
+VIC1,Carwarp Solar Farm,186.0,323,Karadoc Solar Farm,112.0,46.3
+NSW1,Wellington Solar Farm ,216.0,423,West Wyalong Solar Farm,107.0,46.3
+NSW1,Culcairn Solar Farm,466.0,5,Wollar Solar Farm,280.0,46.3
+VIC1,Girgarre Solar Farm,93.31,374,Gannawarra Solar Farm,50.0,46.3
+NSW1,Stubbo Solar Farm 1,255.0,422,Suntop Solar Farm,150.0,46.1
+NSW1,West Wyalong Solar Farm,105.0,340,Nyngan Solar Plant,102.0,46.1
+NSW1,Hillston Sun Farm ,110.0,423,West Wyalong Solar Farm,107.0,46.1
+VIC1,Girgarre Solar Farm,93.31,14,Glenrowan West Solar Farm,110.0,46.1
+QLD1,Barcaldine Solar Farm,20.0,358,Collinsville Solar Farm,42.0,45.9
+QLD1,Middlemount Solar Farm,30.0,359,Daydream Solar Farm,50.0,45.7
+QLD1,Barcaldine Solar Farm,20.0,394,Childers Solar Farm,,45.6
+NSW1,Wellington Solar Farm ,216.0,5,Wollar Solar Farm,280.0,45.4
+NSW1,Wagga North Solar Farm,55.0,423,West Wyalong Solar Farm,107.0,45.1
+NSW1,Darlington Point Solar Farm,324.0,426,Limondale Solar Farm,313.0,44.9
+QLD1,Broadsound Energy Park,368.0,401,Wandoan South Solar,,44.8
+NSW1,Gullen Range Solar Farm,10.0,356,Mugga Lane Solar Park,13.0,44.5
+VIC1,Lancaster Solar Farm,94.0,374,Gannawarra Solar Farm,50.0,44.3
+NSW1,Glenellen Solar Farm,264.0,425,Finley Solar Farm,162.4,44.3
+VIC1,Horsham Renewable Energy Park,100.0,14,Glenrowan West Solar Farm,110.0,44.0
+NSW1,Junee Solar Farm,36.0,348,Moree,60.0,44.0
+NSW1,Jemalong Solar Project,55.0,386,Coleambally Solar Farm,,43.7
+VIC1,Wunghnu Solar Farm,93.5,388,Wemen Solar Farm,110.0,43.7
+QLD1,Aldoga Solar Farm ,535.213,401,Wandoan South Solar,,43.7
+NSW1,Goonumbla Solar Farm,85.0,419,Gunnedah Solar Farm,110.0,43.7
+QLD1,Barcaldine Solar Farm,20.0,366,Emerald Solar Farm,68.0,43.5
+NSW1,Walla Walla Solar Farm 1,201.6,423,West Wyalong Solar Farm,107.0,43.5
+NSW1,Junee Solar Farm,36.0,419,Gunnedah Solar Farm,110.0,43.5
+VIC1,Kerang Solar Plant,37.0,323,Karadoc Solar Farm,112.0,43.5
+SA1,Port Augusta Renewable Energy Park,99.0,367,Tailem Bend Solar Farm,95.0,43.4
+VIC1,Carwarp Solar Farm,186.0,428,Kiamal Solar Farm,200.0,43.2
+VIC1,Carwarp Solar Farm,186.0,374,Gannawarra Solar Farm,50.0,43.0
+QLD1,Baking Board Solar Farm,17.5,12,Gangarri Solar Farm,120.0,42.9
+NSW1,Darlington Point Solar Farm,324.0,424,Avonlie,245.0,42.9
+NSW1,Wagga North Solar Farm,55.0,356,Mugga Lane Solar Park,13.0,42.8
+QLD1,Valdora Solar Farm,15.0,413,Moura Solar Farm,110.0,42.7
+QLD1,Hughenden Solar Farm,20.97,357,Haughton River Solar Farm,500.0,42.6
+NSW1,Molong Solar Farm,36.0,423,West Wyalong Solar Farm,107.0,42.3
+QLD1,Kidston Solar Project Phase One,50.0,393,Hamilton Solar Farm,69.0,42.3
+QLD1,Maryrorough Solar Farm,33.0,363,Rugby Run Solar Farm,65.0,42.2
+QLD1,Gunsynd Solar Farm,122.775,414,Susan River Solar Farm,95.0,42.1
+NSW1,Goonumbla Solar Farm,85.0,386,Coleambally Solar Farm,,42.0
+NSW1,Sebastopol Solar Farm,110.0,418,Metz Solar Farm,115.0,42.0
+NSW1,Wagga North Solar Farm,55.0,380,Manildra Solar Farm,46.0,42.0
+QLD1,Valdora Solar Farm,15.0,401,Wandoan South Solar,,42.0
+NSW1,Narromine Solar Farm,10.0,410,New England Solar Farm,,42.0
+QLD1,Gunsynd Solar Farm,122.775,360,Darling Downs Solar Farm,110.0,41.9
+SA1,Tailem Bend Solar Project 1,108.0,409,Bungala Solar Farm,220.0,41.8
+QLD1,Broadsound Energy Park,368.0,4,Bluegrass Solar Farm,148.0,41.7
+NSW1,Culcairn Solar Farm,466.0,426,Limondale Solar Farm,313.0,41.7
+QLD1,Baking Board Solar Farm,17.5,360,Darling Downs Solar Farm,110.0,41.6
+QLD1,Woolooga Solar Farm,222.5,4,Bluegrass Solar Farm,148.0,41.5
+NSW1,Darlington Point Solar Farm,324.0,6,Crudine Ridge Wind Farm,138.0,41.5
+NSW1,Hillston Sun Farm ,110.0,422,Suntop Solar Farm,150.0,41.3
+VIC1,Glenrowan West Solar Farm,132.0,387,Bannerton Solar Farm,88.0,41.2
+NSW1,Molong Solar Farm,36.0,348,Moree,60.0,41.1
+NSW1,Corowa Solar Farm,36.0,348,Moree,60.0,41.1
+NSW1,Quorn Park Solar Hybrid,96.0,420,Nevertire Solar Farm,105.0,41.1
+NSW1,Junee Solar Farm,36.0,420,Nevertire Solar Farm,105.0,41.1
+QLD1,Gunsynd Solar Farm,122.775,12,Gangarri Solar Farm,120.0,40.9
+QLD1,Kidston Solar Project Phase One,50.0,359,Daydream Solar Farm,50.0,40.9
+NSW1,Narromine Solar Farm,10.0,424,Avonlie,245.0,40.8
+NSW1,Quorn Park Solar Hybrid,96.0,6,Crudine Ridge Wind Farm,138.0,40.6
+NSW1,Narromine Solar Farm,10.0,356,Mugga Lane Solar Park,13.0,40.6
+VIC1,Goorambat East Solar Farm,348.6,429,Yetpool Solar Farm,,40.5
+QLD1,Kidston Solar Project Phase One,50.0,358,Collinsville Solar Farm,42.0,40.5
+VIC1,Kerang Solar Plant,37.0,387,Bannerton Solar Farm,88.0,40.4
+VIC1,Glenrowan West Solar Farm,132.0,430,Winton Solar Farm,106.0,40.1
+VIC1,Cohuna Solar Farm,31.0,1,Mokoan Solar Farm,46.0,40.1
+NSW1,Wellington North Solar Farm,436.0,426,Limondale Solar Farm,313.0,40.0
+VIC1,Horsham Renewable Energy Park,100.0,388,Wemen Solar Farm,110.0,40.0
+VIC1,Wunghnu Solar Farm,93.5,370,Numurkah Solar Farm,100.0,40.0
+QLD1,Hughenden Solar Farm,20.97,392,Whitsunday Solar Farm,69.0,39.8
+VIC1,Wangaratta Solar Farm,26.4,387,Bannerton Solar Farm,88.0,39.7
+QLD1,Aldoga Solar Farm ,535.213,366,Emerald Solar Farm,68.0,39.5
+QLD1,Broadsound Energy Park,368.0,417,Western Downs,400.0,39.3
+NSW1,Wellington North Solar Farm,436.0,423,West Wyalong Solar Farm,107.0,39.2
+VIC1,Horsham Renewable Energy Park,100.0,370,Numurkah Solar Farm,100.0,39.2
+NSW1,Goonumbla Solar Farm,85.0,380,Manildra Solar Farm,46.0,39.1
+QLD1,Kennedy Energy Park,16.0,366,Emerald Solar Farm,68.0,39.0
+QLD1,Kingaroy Solar Farm,47.0,360,Darling Downs Solar Farm,110.0,39.0
+NSW1,White Rock Solar Farm,22.0,384,Griffith Solar Farm,36.0,38.9
+NSW1,Quorn Park Solar Hybrid,96.0,318,Broken Hill Solar Plant,53.0,38.9
+SA1,Tailem Bend Solar Project 1,108.0,322,Wilpena Solar Farm,145.0,38.9
+QLD1,Aldoga Solar Farm ,535.213,12,Gangarri Solar Farm,120.0,38.8
+VIC1,Girgarre Solar Farm,93.31,370,Numurkah Solar Farm,100.0,38.7
+NSW1,Corowa Solar Farm,36.0,380,Manildra Solar Farm,46.0,38.5
+QLD1,Oakey 2 Solar Farm,65.0,413,Moura Solar Farm,110.0,38.5
+QLD1,Maryrorough Solar Farm,33.0,359,Daydream Solar Farm,50.0,38.5
+NSW1,Molong Solar Farm,36.0,380,Manildra Solar Farm,46.0,38.5
+NSW1,South Keswick Solar Farm,15.0,356,Mugga Lane Solar Park,13.0,38.2
+QLD1,Longreach Solar Farm,17.0,4,Bluegrass Solar Farm,148.0,37.9
+NSW1,Capital East Solar Farm,0.205,386,Coleambally Solar Farm,,37.8
+NSW1,Hillston Sun Farm ,110.0,410,New England Solar Farm,,37.8
+QLD1,Oakey 2 Solar Farm,65.0,392,Whitsunday Solar Farm,69.0,37.7
+QLD1,Longreach Solar Farm,17.0,413,Moura Solar Farm,110.0,37.4
+NSW1,White Rock Solar Farm,22.0,346,Royalla Solar Farm,20.0,37.0
+NSW1,Wellington North Solar Farm,436.0,7,Walla Walla Solar Farm,300.0,37.0
+QLD1,Longreach Solar Farm,17.0,362,Clare Solar Farm,130.0,36.9
+NSW1,Culcairn Solar Farm,466.0,427,Sunraysia Solar Farm,200.0,36.8
+QLD1,Oakey 2 Solar Farm,65.0,359,Daydream Solar Farm,50.0,36.7
+QLD1,Woolooga Solar Farm,222.5,362,Clare Solar Farm,130.0,36.3
+QLD1,Maryrorough Solar Farm,33.0,11,Ross River Solar Farm,116.0,36.2
+SA1,Port Augusta Renewable Energy Park,99.0,322,Wilpena Solar Farm,145.0,35.7
+NSW1,Capital East Solar Farm,0.205,390,Parkes Solar Farm,66.0,35.6
+QLD1,Baking Board Solar Farm,17.5,401,Wandoan South Solar,,35.6
+VIC1,Goorambat East Solar Farm,348.6,428,Kiamal Solar Farm,200.0,35.5
+NSW1,South Keswick Solar Farm,15.0,337,Liddell Solar Thermal,9.3,35.3
+NSW1,Stubbo Solar Farm 2,248.0,427,Sunraysia Solar Farm,200.0,35.0
+VIC1,Wangaratta Solar Farm,26.4,430,Winton Solar Farm,106.0,35.0
+QLD1,Warwick Solar Farm 1 ,39.0,12,Gangarri Solar Farm,120.0,34.7
+QLD1,Warwick Solar Farm 2,39.0,12,Gangarri Solar Farm,120.0,34.7
+NSW1,Stubbo Solar Farm 1,255.0,427,Sunraysia Solar Farm,200.0,34.5
+QLD1,Warwick Solar Farm 2,39.0,359,Daydream Solar Farm,50.0,34.4
+QLD1,Warwick Solar Farm 1 ,39.0,359,Daydream Solar Farm,50.0,34.4
+QLD1,Oakey 1 Solar Farm,30.0,401,Wandoan South Solar,,34.0
+QLD1,Kennedy Energy Park,16.0,416,Edenvale Solar Farm,204.0,33.6
+QLD1,Oakey 1 Solar Farm,30.0,359,Daydream Solar Farm,50.0,33.3
+SA1,Mannum 2 Solar Farm,37.0,367,Tailem Bend Solar Farm,95.0,33.1
+QLD1,Kennedy Energy Park,16.0,392,Whitsunday Solar Farm,69.0,32.9
+NSW1,Stubbo Solar Farm 2,248.0,423,West Wyalong Solar Farm,107.0,32.6
+VIC1,Cohuna Solar Farm,31.0,430,Winton Solar Farm,106.0,32.5
+VIC1,Cohuna Solar Farm,31.0,374,Gannawarra Solar Farm,50.0,32.4
+NSW1,Stubbo Solar Farm 1,255.0,423,West Wyalong Solar Farm,107.0,32.4
+NSW1,South Keswick Solar Farm,15.0,318,Broken Hill Solar Plant,53.0,32.3
+QLD1,Oakey 1 Solar Farm,30.0,413,Moura Solar Farm,110.0,32.1
+NSW1,Capital East Solar Farm,0.205,380,Manildra Solar Farm,46.0,32.1
+QLD1,Warwick Solar Farm 1 ,39.0,401,Wandoan South Solar,,31.8
+QLD1,Warwick Solar Farm 2,39.0,401,Wandoan South Solar,,31.8
+SA1,Port Augusta Renewable Energy Park,99.0,409,Bungala Solar Farm,220.0,31.1
+SA1,Adelaide Desalination Plant,24.97,367,Tailem Bend Solar Farm,95.0,30.3
+SA1,Bolivar Waste Water Treatment Plant,8.25,367,Tailem Bend Solar Farm,95.0,29.7
+VIC1,Goorambat East Solar Farm,348.6,323,Karadoc Solar Farm,112.0,29.3
+SA1,Murray Bridge-Onkaparinga Pipeline Pumping Station No 2,13.75,367,Tailem Bend Solar Farm,95.0,27.7
+SA1,Happy Valley Water Treatment Plant,11.0,367,Tailem Bend Solar Farm,95.0,26.9
+SA1,Adelaide Desalination Plant,24.97,322,Wilpena Solar Farm,145.0,26.3
+SA1,"Mannum - Adelaide Pipeline Pumping Station No 3, PV Units 1-6",16.5,367,Tailem Bend Solar Farm,95.0,25.5
+SA1,"Mannum - Adelaide Pipeline Pumping Station No 2, PV Units 1-6",16.5,367,Tailem Bend Solar Farm,95.0,25.5
+SA1,Christies Beach Wastewater Treatment Plant,3.83,367,Tailem Bend Solar Farm,95.0,24.6
+SA1,Morgan-Whyalla Pipeline Pumping Station No 3,7.5,409,Bungala Solar Farm,220.0,23.0
+SA1,Morgan-Whyalla Pipeline Pumping Station No 2,5.5,409,Bungala Solar Farm,220.0,22.8
+SA1,Morgan-Whyalla Pipeline Pumping Station No 1,5.5,409,Bungala Solar Farm,220.0,22.8
+SA1,Morgan-Whyalla Pipeline Pumping Station No 4,5.5,409,Bungala Solar Farm,220.0,22.8
+SA1,Morgan-Whyalla Pipeline Pumping Station No 3,7.5,367,Tailem Bend Solar Farm,95.0,22.0
+SA1,Morgan-Whyalla Pipeline Pumping Station No 2,5.5,367,Tailem Bend Solar Farm,95.0,21.6
+SA1,Morgan-Whyalla Pipeline Pumping Station No 1,5.5,367,Tailem Bend Solar Farm,95.0,21.6
+SA1,Morgan-Whyalla Pipeline Pumping Station No 4,5.5,367,Tailem Bend Solar Farm,95.0,21.6
+SA1,Happy Valley Water Treatment Plant,11.0,322,Wilpena Solar Farm,145.0,19.8
+SA1,Morgan-Whyalla Pipeline Pumping Station No 3,7.5,322,Wilpena Solar Farm,145.0,19.6
+SA1,Morgan-Whyalla Pipeline Pumping Station No 4,5.5,322,Wilpena Solar Farm,145.0,19.4
+SA1,Morgan-Whyalla Pipeline Pumping Station No 1,5.5,322,Wilpena Solar Farm,145.0,19.4
+SA1,Morgan-Whyalla Pipeline Pumping Station No 2,5.5,322,Wilpena Solar Farm,145.0,19.4
+SA1,Adelaide Desalination Plant,24.97,409,Bungala Solar Farm,220.0,19.4
+SA1,Happy Valley Water Treatment Plant,11.0,409,Bungala Solar Farm,220.0,19.3
+SA1,Murray Bridge-Onkaparinga Pipeline Pumping Station No 2,13.75,409,Bungala Solar Farm,220.0,19.0
+SA1,Bolivar Waste Water Treatment Plant,8.25,322,Wilpena Solar Farm,145.0,18.9
+SA1,Bolivar Waste Water Treatment Plant,8.25,409,Bungala Solar Farm,220.0,18.5
+SA1,Mannum 2 Solar Farm,37.0,322,Wilpena Solar Farm,145.0,15.8
+SA1,Christies Beach Wastewater Treatment Plant,3.83,322,Wilpena Solar Farm,145.0,15.4
+SA1,Christies Beach Wastewater Treatment Plant,3.83,409,Bungala Solar Farm,220.0,15.2
+SA1,"Mannum - Adelaide Pipeline Pumping Station No 3, PV Units 1-6",16.5,322,Wilpena Solar Farm,145.0,14.1
+SA1,"Mannum - Adelaide Pipeline Pumping Station No 2, PV Units 1-6",16.5,322,Wilpena Solar Farm,145.0,14.1
+SA1,Mannum 2 Solar Farm,37.0,409,Bungala Solar Farm,220.0,14.0
+SA1,Murray Bridge-Onkaparinga Pipeline Pumping Station No 2,13.75,322,Wilpena Solar Farm,145.0,13.7
+SA1,"Mannum - Adelaide Pipeline Pumping Station No 3, PV Units 1-6",16.5,409,Bungala Solar Farm,220.0,10.4
+SA1,"Mannum - Adelaide Pipeline Pumping Station No 2, PV Units 1-6",16.5,409,Bungala Solar Farm,220.0,10.4

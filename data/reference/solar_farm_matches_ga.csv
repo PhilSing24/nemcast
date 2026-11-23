@@ -1,0 +1,131 @@
+region,aemo_name,duids,aemo_mw,site_id,site_name,site_mw,lat,lon,name_score,cap_score,score,decision,method
+NSW1,Avonlie Solar Farm,AVLSF1,254.1,424,Avonlie,245.0,-34.915367020000005,146.6097643,100.0,96.41873278236915,99.3,accepted,auto: name+capacity
+NSW1,Beryl Solar Farm,BERYLSF1,98.0,421,Beryl Solar Farm,111.0,-32.348380160000005,149.4609977,100.0,88.28828828828829,97.7,accepted,auto: name+capacity
+NSW1,Broken Hill Solar Plant,BROKENH1,53.76,318,Broken Hill Solar Plant,53.0,-31.98669401,141.39155253,100.0,98.58630952380952,99.7,accepted,auto: name+capacity
+NSW1,Coleambally Solar Farm,COLEASF1,180.0,386,Coleambally Solar Farm,,-34.74342566,145.9534027,100.0,50.0,90.0,accepted,auto: name+capacity
+NSW1,Finley Solar Farm,FINLYSF1,162.36,425,Finley Solar Farm,162.4,-35.639723929999995,145.51231276000001,100.0,99.97536945812809,100.0,accepted,auto: name+capacity
+NSW1,Griffith Solar Farm,GRIFSF1,27.2,384,Griffith Solar Farm,36.0,-34.3155189,146.10942113,100.0,75.55555555555556,95.1,accepted,auto: name+capacity
+NSW1,Gunnedah Solar Farm,GNNDHSF1,144.0,419,Gunnedah Solar Farm,110.0,-30.95121238,150.34317811,100.0,76.38888888888889,95.3,accepted,auto: name+capacity
+NSW1,Limondale Solar Farm 2,LIMOSF21,38.0,426,Limondale Solar Farm,313.0,-34.77156937,143.51436305,,,100.0,accepted,human review
+NSW1,Manildra solar Farm,MANSLR1,50.0,380,Manildra Solar Farm,46.0,-33.17326864,148.71803885999998,100.0,92.0,98.4,accepted,auto: name+capacity
+NSW1,Metz Solar Farm,METZSF1,135.0,418,Metz Solar Farm,115.0,-30.51926972,151.84887156000002,100.0,85.18518518518519,97.0,accepted,auto: name+capacity
+NSW1,Moree Solar Farm,MOREESF1,57.064,348,Moree,60.0,-29.572391439999997,149.86074216,100.0,95.10666666666665,99.0,accepted,auto: name+capacity
+NSW1,Mugga Lane Solar Park,MLSP1,12.0,356,Mugga Lane Solar Park,13.0,-35.398893390000005,149.14599886000002,100.0,92.3076923076923,98.5,accepted,auto: name+capacity
+NSW1,Nevertire Solar Farm,NEVERSF1,132.0,420,Nevertire Solar Farm,105.0,-31.825095129999998,147.70999844,100.0,79.54545454545455,95.9,accepted,auto: name+capacity
+NSW1,New England Solar Farm,NEWENSF1;NEWENSF2,470.0,410,New England Solar Farm,,-30.62542627,151.61779211,100.0,50.0,90.0,accepted,auto: name+capacity
+NSW1,Nyngan Solar Plant,NYNGAN1,102.141,340,Nyngan Solar Plant,102.0,-31.55272731,147.08535823,100.0,99.86195553205862,100.0,accepted,auto: name+capacity
+NSW1,Parkes Solar Farm,PARSF1,55.0,390,Parkes Solar Farm,66.0,-33.10272111,148.0749959,100.0,83.33333333333334,96.7,accepted,auto: name+capacity
+NSW1,Royalla Solar Farm,ROYALLA1,20.0,346,Royalla Solar Farm,20.0,-35.489670780000004,149.1434797,100.0,100.0,100.0,accepted,auto: name+capacity
+NSW1,SUNRAYSIA SF,SUNRSF1,228.0,427,Sunraysia Solar Farm,200.0,-34.79344355,143.51228425,100.0,87.71929824561404,97.5,accepted,auto: name+capacity
+NSW1,Suntop Solar Farm,SUNTPSF1,175.0,422,Suntop Solar Farm,150.0,-32.57927497,148.82145198,100.0,85.71428571428572,97.1,accepted,auto: name+capacity
+NSW1,Walla Walla Solar Farm 2,WLWLSF2,201.6,7,Walla Walla Solar Farm,300.0,-35.738696239999996,146.94593725,,,100.0,accepted,human review
+NSW1,Wollar Solar Farm,WOLARSF1,324.0,5,Wollar Solar Farm,280.0,-32.408388769999995,149.94254977,100.0,86.41975308641976,97.3,accepted,auto: name+capacity
+NSW1,Wyalong Solar Farm,WYASF1,62.0,423,West Wyalong Solar Farm,107.0,-33.809438379999996,147.33645764,,,100.0,accepted,human review
+QLD1,Bluegrass Hybrid,BLUEGSF1,183.0,4,Bluegrass Solar Farm,148.0,-26.6921703,150.50322189,86.0,80.87431693989072,85.0,accepted,auto: name+capacity
+QLD1,Childers Solar Farm,CHILDSF1,64.38,394,Childers Solar Farm,,-25.2927529,152.40504273,100.0,50.0,90.0,accepted,auto: name+capacity
+QLD1,Clare Solar Farm,CLARESF1,110.262,362,Clare Solar Farm,130.0,-19.83975726,147.21054941,100.0,84.81692307692308,97.0,accepted,auto: name+capacity
+QLD1,Clermont Solar Farm,CLERMSF1,92.5,365,Clermont Solar Farm,100.0,-22.84463085,147.58553048,100.0,92.5,98.5,accepted,auto: name+capacity
+QLD1,Collinsville Solar PV Power Station,CSPVPS1,42.0,358,Collinsville Solar Farm,42.0,-20.54106655,147.80744602000001,100.0,100.0,100.0,accepted,auto: name+capacity
+QLD1,Columboola Solar Farm,COLUMSF1,217.0,415,Columboola Solar Farm,162.0,-26.63587932,150.2823621,100.0,74.65437788018433,94.9,accepted,auto: name+capacity
+QLD1,Darling Downs Solar Farm,DDSF1,121.0,360,Darling Downs Solar Farm,110.0,-27.120605989999998,150.89391662,100.0,90.9090909090909,98.2,accepted,auto: name+capacity
+QLD1,Daydream Solar Farm,DAYDSF1,167.0,359,Daydream Solar Farm,50.0,-20.49359824,147.77095207000002,100.0,29.940119760479046,86.0,accepted,auto: name+capacity
+QLD1,Edenvale Solar Park,EDENVSF1,180.0,416,Edenvale Solar Farm,204.0,-26.93140341,150.58214981999998,100.0,88.23529411764706,97.6,accepted,auto: name+capacity
+QLD1,Emerald Solar Park,EMERASF1,88.0,366,Emerald Solar Farm,68.0,-23.508351769999997,148.13472178,100.0,77.27272727272727,95.5,accepted,auto: name+capacity
+QLD1,Gangarri Solar Farm,GANGARR1,162.0,12,Gangarri Solar Farm,120.0,-26.269096819999998,149.76436708999998,100.0,74.07407407407408,94.8,accepted,auto: name+capacity
+QLD1,Hamilton Solar Farm,HAMISF1,57.5,393,Hamilton Solar Farm,69.0,-20.5048063,147.76708689,100.0,83.33333333333334,96.7,accepted,auto: name+capacity
+QLD1,Haughton Solar Farm Stage 1,HAUGHT11,132.0,357,Haughton River Solar Farm,500.0,-19.74257468,147.04897371,,,100.0,accepted,human review
+QLD1,Hayman Solar Farm,HAYMSF1,57.75,391,Hayman Solar Farm,180.0,-20.48726728,147.76258957,100.0,32.08333333333333,86.4,accepted,auto: name+capacity
+QLD1,Lilyvale Solar Farm,LILYSF1,118.0,364,Lilydale Solar Farm,100.0,-23.08745985,148.43900781,,,100.0,accepted,human review
+QLD1,Moura Solar Farm,MOUSF1,99.0,413,Moura Solar Farm,110.0,-24.510357730000003,150.0772522,100.0,90.0,98.0,accepted,auto: name+capacity
+QLD1,Ross River Solar Farm,RRSF1,128.0,11,Ross River Solar Farm,116.0,-19.4128101,146.72062814,100.0,90.625,98.1,accepted,auto: name+capacity
+QLD1,Rugby Run Solar Farm,RUGBYR1,83.0,363,Rugby Run Solar Farm,65.0,-22.14045618,147.91877241,100.0,78.3132530120482,95.7,accepted,auto: name+capacity
+QLD1,Sun Metals Solar Farm,SMCSF1,143.0,395,Sun Metals Solar Farm,124.0,-19.33544295,146.88850403,100.0,86.7132867132867,97.3,accepted,auto: name+capacity
+QLD1,Susan River Solar Farm,SRSF1,85.26,414,Susan River Solar Farm,95.0,-25.422648249999998,152.74429816,100.0,89.74736842105264,97.9,accepted,auto: name+capacity
+QLD1,Wandoan Solar Farm,WANDSF1;WANDSF2,469.0,401,Wandoan South Solar,,-26.26158762,149.76672281999998,,,100.0,accepted,human review
+QLD1,Western Downs GPH,WDGPH1,501.0,417,Western Downs,400.0,-26.95216774,150.69364144,93.33333333333334,79.84031936127745,90.6,accepted,auto: name+capacity
+QLD1,Whitsunday Solar Farm,WHITSF1,57.5,392,Whitsunday Solar Farm,69.0,-20.494869660000003,147.74807024,100.0,83.33333333333334,96.7,accepted,auto: name+capacity
+SA1,Bungala One Solar Farm,BNGSF1,135.0,409,Bungala Solar Farm,220.0,-32.414537319999994,137.84749416,,,100.0,accepted,human review
+SA1,Bungala Two Solar Farm,BNGSF2,135.0,409,Bungala Solar Farm,220.0,-32.414537319999994,137.84749416,,,100.0,accepted,human review
+SA1,Tailem Bend 2 Hybrid Renewable Power Station,TB2SF1,105.0,367,Tailem Bend Solar Farm,95.0,-35.27034683,139.48830015000001,,,100.0,accepted,human review
+VIC1,Bannerton Solar Park,BANN1,100.0,387,Bannerton Solar Farm,88.0,-34.68708776,142.77864797,100.0,88.0,97.6,accepted,auto: name+capacity
+VIC1,Gannawarra Solar Farm,GANNSF1,55.0,374,Gannawarra Solar Farm,50.0,-35.73316622,143.780391,100.0,90.9090909090909,98.2,accepted,auto: name+capacity
+VIC1,Glenrowan Solar Farm,GLENSF1,126.0,14,Glenrowan West Solar Farm,110.0,-36.49864474,146.13976941,,,100.0,accepted,human review
+VIC1,Karadoc Solar Farm,KARSF1,104.0,323,Karadoc Solar Farm,112.0,-34.415406499999996,142.25209891,100.0,92.85714285714286,98.6,accepted,auto: name+capacity
+VIC1,Kiamal Solar Farm,KIAMSF1,239.0,428,Kiamal Solar Farm,200.0,-35.02969607,142.29423842999998,100.0,83.68200836820083,96.7,accepted,auto: name+capacity
+VIC1,Mokoan Solar Farm,MOKOSF1,58.0,1,Mokoan Solar Farm,46.0,-36.49033873,146.13079262,100.0,79.3103448275862,95.9,accepted,auto: name+capacity
+VIC1,Numurkah Solar Farm,NUMURSF1,112.0,370,Numurkah Solar Farm,100.0,-36.15923532,145.47455804,100.0,89.28571428571429,97.9,accepted,auto: name+capacity
+VIC1,Wemen Solar Farm,WEMENSF1,97.5,388,Wemen Solar Farm,110.0,-34.78818097,142.54136444,100.0,88.63636363636364,97.7,accepted,auto: name+capacity
+VIC1,Winton North Solar Farm,WINNSF1,130.0,430,Winton Solar Farm,106.0,-36.49621907,146.13116549,,,100.0,accepted,human review
+VIC1,Yatpool Solar Farm,YATSF1,94.0,429,Yetpool Solar Farm,,-34.39434305,142.18459876,,,100.0,accepted,human review
+NSW1,Limondale Solar Farm 1,LIMOSF11,275.0,426,Limondale Solar Farm,313.0,-34.77156937,143.51436305,95.0,87.8594249201278,93.6,review,auto: shared site? (site already matched)
+NSW1,Walla Walla Solar Farm 1,WLWLSF1,201.6,7,Walla Walla Solar Farm,300.0,-35.738696239999996,146.94593725,95.83333333333333,67.19999999999999,90.1,review,auto: shared site? (site already matched)
+NSW1,West Wyalong Solar Farm,WSTWYSF1,105.0,423,West Wyalong Solar Farm,107.0,-33.809438379999996,147.33645764,100.0,98.13084112149532,99.6,review,auto: shared site? (site already matched)
+SA1,Tailem Bend Solar Project 1,TBSF1,108.0,367,Tailem Bend Solar Farm,95.0,-35.27034683,139.48830015000001,95.83333333333333,87.96296296296296,94.3,review,auto: shared site? (site already matched)
+VIC1,Glenrowan West Solar Farm,GLRWNSF1,132.0,14,Glenrowan West Solar Farm,110.0,-36.49864474,146.13976941,100.0,83.33333333333334,96.7,review,auto: shared site? (site already matched)
+VIC1,Winton Solar Farm,WINTSF1,107.0,430,Winton Solar Farm,106.0,-36.49621907,146.13116549,100.0,99.06542056074767,99.8,review,auto: shared site? (site already matched)
+NSW1,Bomen Solar Farm,BOMENSF1,121.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Capital East Solar Farm,CESF1,0.205,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Corowa Solar Farm,CRWASF1,36.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Culcairn Solar Farm,CUSF1,466.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Darlington Point Solar Farm,DARLSF1,324.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Glenellen Solar Farm,GESF1,264.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Goonumbla Solar Farm,GOONSF1,85.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Gullen Range Solar Farm,GULLRSF1,10.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Hillston Sun Farm ,HILLSTN1,110.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Jemalong Solar Project,JEMALNG1,55.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Junee Solar Farm,JUNEESF1,36.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Molong Solar Farm,MOLNGSF1,36.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Mulwala Solar Farm,MULWASF1,31.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Narromine Solar Farm,NASF1,10.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Quorn Park Solar Hybrid,QPSFB1,96.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Sebastopol Solar Farm,SEBSF1,110.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,South Keswick Solar Farm,SKSF1,15.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Stubbo Solar Farm 1,STUBSF1,255.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Stubbo Solar Farm 2,STUBSF2,248.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Wagga North Solar Farm,WAGGNSF1,55.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Wellington North Solar Farm,WELNSF1,436.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,Wellington Solar Farm ,WELLSF1,216.0,,,,,,,,,unmatched,no candidate above threshold
+NSW1,White Rock Solar Farm,WRSF1,22.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Aldoga Solar Farm ,ALDGASF1,535.213,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Baking Board Solar Farm,BAKING1,17.5,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Barcaldine Solar Farm,BARCSF1,20.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Broadsound Energy Park,BRDDSF01,368.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Bundaberg Solar Farm,BUSF1,101.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Gunsynd Solar Farm,GUSF1,122.775,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Hughenden Solar Farm,HUGSF1,20.97,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Kennedy Energy Park,KEPSF1,16.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Kidston Solar Project Phase One,KSP1,50.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Kingaroy Solar Farm,KINGASF1,47.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Longreach Solar Farm,LRSF1,17.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Maryrorough Solar Farm,MARYRSF1,33.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Middlemount Solar Farm,MIDDLSF1,30.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Munna Creek Solar Farm,MUCRKSF1,154.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Oakey 1 Solar Farm,OAKEY1SF,30.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Oakey 2 Solar Farm,OAKEY2SF,65.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Valdora Solar Farm,VALDORA1,15.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Warwick Solar Farm 1 ,WARWSF1,39.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Warwick Solar Farm 2,WARWSF2,39.0,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Woolooga Solar Farm,WOOLGSF1,222.5,,,,,,,,,unmatched,no candidate above threshold
+QLD1,Yarranlea Solar Farm,YARANSF1,121.0,,,,,,,,,unmatched,no candidate above threshold
+SA1,Adelaide Desalination Plant,ADPPV1;ADPPV2;ADPPV3,24.97,,,,,,,,,unmatched,no candidate above threshold
+SA1,Bolivar Waste Water Treatment Plant,BOWWPV1,8.25,,,,,,,,,unmatched,no candidate above threshold
+SA1,Christies Beach Wastewater Treatment Plant,CBWWPV1;CBWWPV2,3.83,,,,,,,,,unmatched,no candidate above threshold
+SA1,Happy Valley Water Treatment Plant,HVWWPV1,11.0,,,,,,,,,unmatched,no candidate above threshold
+SA1,"Mannum - Adelaide Pipeline Pumping Station No 2, PV Units 1-6",MAPS2PV1,16.5,,,,,,,,,unmatched,no candidate above threshold
+SA1,"Mannum - Adelaide Pipeline Pumping Station No 3, PV Units 1-6",MAPS3PV1,16.5,,,,,,,,,unmatched,no candidate above threshold
+SA1,Mannum 2 Solar Farm,MANNSF2,37.0,,,,,,,,,unmatched,no candidate above threshold
+SA1,Morgan-Whyalla Pipeline Pumping Station No 1,MWPS1PV1,5.5,,,,,,,,,unmatched,no candidate above threshold
+SA1,Morgan-Whyalla Pipeline Pumping Station No 2,MWPS2PV1,5.5,,,,,,,,,unmatched,no candidate above threshold
+SA1,Morgan-Whyalla Pipeline Pumping Station No 3,MWPS3PV1,7.5,,,,,,,,,unmatched,no candidate above threshold
+SA1,Morgan-Whyalla Pipeline Pumping Station No 4,MWPS4PV1,5.5,,,,,,,,,unmatched,no candidate above threshold
+SA1,Murray Bridge-Onkaparinga Pipeline Pumping Station No 2,MBPS2PV1,13.75,,,,,,,,,unmatched,no candidate above threshold
+SA1,Port Augusta Renewable Energy Park,PAREPS1,99.0,,,,,,,,,unmatched,no candidate above threshold
+VIC1,Carwarp Solar Farm,CRWARP1,186.0,,,,,,,,,unmatched,no candidate above threshold
+VIC1,Cohuna Solar Farm,COHUNSF1,31.0,,,,,,,,,unmatched,no candidate above threshold
+VIC1,Girgarre Solar Farm,GIRGSF,93.31,,,,,,,,,unmatched,no candidate above threshold
+VIC1,Goorambat East Solar Farm,GOESF1,348.6,,,,,,,,,unmatched,no candidate above threshold
+VIC1,Horsham Renewable Energy Park,FULSF1,100.0,,,,,,,,,unmatched,no candidate above threshold
+VIC1,Kerang Solar Plant,KERNGSP1,37.0,,,,,,,,,unmatched,no candidate above threshold
+VIC1,Lancaster Solar Farm,LANCSF1,94.0,,,,,,,,,unmatched,no candidate above threshold
+VIC1,Wangaratta Solar Farm,WNSF1,26.4,,,,,,,,,unmatched,no candidate above threshold
+VIC1,Wunghnu Solar Farm,WUNUSF1,93.5,,,,,,,,,unmatched,no candidate above threshold

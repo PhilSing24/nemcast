@@ -1,0 +1,22 @@
+aemo_name,region,osm_id,note
+Western Downs GPH,QLD1,way/1088316972,GPH = Green Power Hub
+Goorambat East Solar Farm,VIC1,way/1441528831,OSM name typo (Ssolar)
+Stubbo Solar Farm 2,NSW1,relation/17728463,Stage of the Stubbo site
+Kiamal Solar Farm,VIC1,way/948954306,OSM element is Stage 1 of the same farm
+Walla Walla Solar Farm 1,NSW1,way/1303191900,Stage of the Walla Walla site
+Bluegrass Hybrid,QLD1,way/1049633704,Hybrid = solar + battery at the Blue Grass site
+Bungala One Solar Farm,SA1,way/635460074,Stage of the Bungala site
+Haughton Solar Farm Stage 1,QLD1,way/949429977,Stage 1 of the Haughton site
+Tailem Bend 2 Hybrid Renewable Power Station,SA1,way/708047845,Stage of the Tailem Bend site
+Quorn Park Solar Hybrid,NSW1,way/1378872767,Hybrid = solar + battery at Quorn Park
+Warwick Solar Farm 1,QLD1,way/1020772874,Stage of the Warwick site
+Limondale Solar Farm 2,NSW1,way/710073323,Stage of the Limondale site
+Mannum 2 Solar Farm,SA1,way/961616613,Same farm (OSM: Mannum PPS.2)
+Kerang Solar Plant,VIC1,way/1360860740,Approximate: only solar plant at Kerang in OSM
+Oakey 1 Solar Farm,QLD1,way/800721964,Stage of the Oakey site
+Valdora Solar Farm,QLD1,,Rejected: OSM candidate is Aldoga (Gladstone) - name coincidence
+Happy Valley Water Treatment Plant,SA1,,Rejected: OSM candidate is Bolivar WWTP - different plant
+Wagga North Solar Farm,NSW1,,Rejected: OSM candidate is Wagga Wagga Solar Farm - different farm
+Stubbo Solar Farm 1,NSW1,relation/17728463,Stage of the Stubbo site
+Oakey 2 Solar Farm,QLD1,way/800721964,Stage of the Oakey site
+Warwick Solar Farm 2,QLD1,way/1020772874,Stage of the Warwick site
