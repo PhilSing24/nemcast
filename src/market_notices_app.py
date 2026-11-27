@@ -25,6 +25,7 @@ Usage (from ~/nemcast)
   python src/market_notices_app.py                       # local test -> data/raw/market_notices/
   python src/market_notices_app.py --since-hours 72      # first run: look back 3 days
   python src/market_notices_app.py --out s3://my-bucket/nem/market_notices
+  python src/market_notices_app.py --since-hours 2000 --max-files 200   # backfill in batches of 200
   # Lambda: handler = market_notices_app.lambda_handler, env OUT=s3://..., schedule rate(30 minutes)
 
 The notice text has line breaks and commas: every field is quoted (QUOTE_ALL).
@@ -48,6 +49,8 @@ BASE_URL = "https://nemweb.com.au/Reports/Current/Market_Notice/"   # case-sensi
 FILE_RE = re.compile(r"NEMITWEB1_MKTNOTICE_(\d{8})\.R(\d+)", re.I)
 NEM_TZ = timezone(timedelta(hours=10))
 HEADERS = {"User-Agent": "nemcast-market-notices/1.0 (research; contact via project owner)"}
+PAUSE = 1.0          # seconds between notice downloads: NEMWeb answers 403 to clients that fetch too fast
+BLOCK_WAITS = (30, 60, 120)   # after a 403/429 (rate limit): wait longer before each retry
 COLUMNS = ["notice_id", "created_at_nem", "created_at_utc", "type_id", "type_description",
            "issue_date", "external_reference", "reason_text", "source_file", "fetched_at_utc"]
 HEADER_KEYS = {"notice id": "notice_id", "notice type id": "type_id",
@@ -98,7 +101,9 @@ class Store:
 
 
 # ---------- NEMWeb ----------
-def get(url, session, tries=3):
+def get(url, session, tries=4):
+    """Download one URL. A 403/429 means NEMWeb is rate-limiting us: back off for 30 s, 1 min, 2 min.
+    Other errors (network, 5xx): short waits."""
     for i in range(tries):
         try:
             r = session.get(url, headers=HEADERS, timeout=30)
@@ -107,8 +112,10 @@ def get(url, session, tries=3):
         except requests.RequestException as e:
             if i == tries - 1:
                 raise
-            print(f"  retry {i + 1} after error: {e}")
-            time.sleep(2 * (i + 1))
+            code = getattr(getattr(e, "response", None), "status_code", None)
+            wait = BLOCK_WAITS[min(i, len(BLOCK_WAITS) - 1)] if code in (403, 429) else 2 * (i + 1)
+            print(f"  retry {i + 1} in {wait} s after error: {e}")
+            time.sleep(wait)
 
 
 def list_notices(base_url, session):
@@ -157,7 +164,7 @@ def trading_day(nem_time: datetime) -> str:
 
 
 # ---------- one run ----------
-def run(out, base_url=BASE_URL, since_hours=24, max_files=2000, newlines="keep", now=None):
+def run(out, base_url=BASE_URL, since_hours=24, max_files=2000, newlines="keep", now=None, pause=PAUSE):
     now = now or datetime.now(timezone.utc)
     store = Store(out)
     state = json.loads(store.read_text("_state/last_notice.json") or "{}")
@@ -186,7 +193,11 @@ def run(out, base_url=BASE_URL, since_hours=24, max_files=2000, newlines="keep",
 
     fetched = now.replace(tzinfo=None).isoformat(sep=" ", timespec="seconds")
     rows, failed = [], []
-    for nid, _, name in new:
+    if len(new) > 20:
+        print(f"  downloading {len(new)} notices, {pause:g} s apart (about {len(new) * pause / 60:.0f} min)")
+    for k, (nid, _, name) in enumerate(new):
+        if k:
+            time.sleep(pause)       # be polite: NEMWeb blocks (403) clients that download too fast
         try:
             rec = parse_notice(get(base_url + name, session))
         except Exception as e:      # stop at the first failure so the state never skips a notice
@@ -250,8 +261,9 @@ def main():
     ap.add_argument("--since-hours", type=int, default=24, help="look-back for the very first run only")
     ap.add_argument("--max-files", type=int, default=2000)
     ap.add_argument("--newlines", choices=["keep", "escape"], default="keep")
+    ap.add_argument("--pause", type=float, default=PAUSE, help="seconds between notice downloads (default 1)")
     a = ap.parse_args()
-    run(a.out, a.base_url, a.since_hours, a.max_files, a.newlines)
+    run(a.out, a.base_url, a.since_hours, a.max_files, a.newlines, pause=a.pause)
 
 
 if __name__ == "__main__":

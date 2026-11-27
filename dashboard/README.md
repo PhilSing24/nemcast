@@ -121,4 +121,3 @@ as the pipelines. It is not needed otherwise.
   shadow offset is not modelled. A 2 km parallax column exists (`cloud_prob_par2km`) but is not shown.
 - Rooftop capacity is known by postcode and spread over its pixels, so the rooftop layer is approximate at street level.
 - The cloud and rooftop layers are drawn as 0.1° cells without blur (Highcharts' blur runs out of browser memory).
-- Highcharts needs a commercial licence for business use.

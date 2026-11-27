@@ -12,6 +12,8 @@ How it works
   * Each row is sent when AEMO had published it, the same rule as the training set:
       dispatch tables (price, region summary, interconnectors): at their SETTLEMENTDATE (interval end)
       forecast tables (predispatch price / region summary, PDPASA): the whole run at max(LASTCHANGED) of the run
+      market notices: each notice at its created_at_nem (when AEMO issued it). Read from every
+        data/processed/market_notices/*.parquet (MMSDM history + NEMWeb collection); skipped if none.
   * The lookback is sent at full speed when the run starts; then a simulated clock (the cursor) moves at
     the chosen speed and everything published up to the cursor is sent.
   * Two times are reported on the control topic, for the dashboard:
@@ -28,6 +30,7 @@ One message = one row as JSON (CaféBot format JSONEachRow), times as 'YYYY-MM-D
 Needs: pip install pandas pyarrow   (+ confluent-kafka for --sink kafka)
 """
 import argparse
+import glob
 import json
 import threading
 import time
@@ -54,6 +57,8 @@ TABLES = {
     "predispatchprice":          {"kind": "run", "run": "PREDISPATCHSEQNO", "key": "REGIONID"},
     "predispatchregionsum":      {"kind": "run", "run": "PREDISPATCHSEQNO", "key": "REGIONID"},
     "pdpasaregionsolution":      {"kind": "run", "run": "RUN_DATETIME", "key": "REGIONID"},
+    "market_notices":            {"kind": "event", "time": "created_at_nem", "key": "type_id",
+                                  "glob": "{root}/market_notices/*.parquet", "optional": True},
 }
 MAX_ROWS_PER_TICK = 5000                  # keeps the control page responsive while sending at full speed
 
@@ -92,13 +97,31 @@ def to_lines(df):
     return text.splitlines()
 
 
+def read_events(root, spec, lo, hi):
+    """Small event tables (market notices): every matching file, all columns as text, de-duplicated by the
+    first column, kept when lo < time <= hi. The time column is text in the files; parsed here."""
+    files = sorted(glob.glob(spec["glob"].format(root=root)))
+    if not files:
+        return None
+    df = pd.concat([pd.read_parquet(f).astype("string") for f in files], ignore_index=True)
+    df = df.drop_duplicates(df.columns[0], keep="last")
+    df[spec["time"]] = pd.to_datetime(df[spec["time"]].where(df[spec["time"]].str.len() > 0), errors="coerce")
+    return df[(df[spec["time"]] > lo) & (df[spec["time"]] <= hi)]
+
+
 def load_batches(root, pattern, start, end, lookback_days, log=print):
     """All messages of a run, grouped by publication time: [(pub_time, table, [json lines], [keys]), ...]."""
     lo = start - pd.Timedelta(days=lookback_days)
     batches, counts = [], {}
     for t, spec in TABLES.items():
         path = pattern.format(root=root, t=t)
-        if spec["kind"] == "interval":
+        if spec["kind"] == "event":
+            df = read_events(root, spec, lo, end)
+            if df is None:
+                log(f"  {t:28s} (no files: skipped)")
+                continue
+            df["_pub"] = df[spec["time"]]
+        elif spec["kind"] == "interval":
             df = read_window(path, spec["time"], lo, end)
             df["_pub"] = df[spec["time"]]
         else:

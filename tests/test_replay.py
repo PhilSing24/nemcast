@@ -52,6 +52,15 @@ def root(tmp_path_factory):
     pa_ = pd_.rename(columns={"DATETIME": "INTERVAL_DATETIME"}).drop(columns=["PREDISPATCHSEQNO", "INTERVENTION",
                                                                               "RRP"]).assign(LORCONDITION=0)
     write(root, "pdpasaregionsolution", pa_)
+    # market notices: an old MMSDM-like file (datetime column) and a NEMWeb-like file (all text, a duplicate)
+    nd = Path(root) / "market_notices"
+    nd.mkdir()
+    pd.DataFrame({"notice_id": ["1", "2"], "created_at_nem": pd.to_datetime(["2026-06-21 18:02:11", "2026-06-22 06:31:00"]),
+                  "type_id": ["RESERVE NOTICE", "MARKET INTERVENTION"], "reason_text": ["LOR1 in SA\nline 2", None]}
+                 ).to_parquet(nd / "market_notices_history.parquet", index=False)
+    pd.DataFrame({"notice_id": ["2", "3"], "created_at_nem": ["2026-06-22 06:31:00", "2026-06-22 07:10:00"],
+                  "type_id": ["MARKET INTERVENTION", "PRICES SUBJECT TO REVIEW"], "reason_text": ["x", ""]}
+                 ).to_parquet(nd / "market_notices_nemweb.parquet", index=False)
     return str(root)
 
 
@@ -133,3 +142,20 @@ def test_dispatch_tables_of_one_interval_go_together(root, tmp_path):
     order = [(b[0], b[1]) for b in e.batches]
     i = order.index((pd.Timestamp("2026-06-22 00:30"), "dispatchprice"))
     assert [t for _, t in order[i:i + 3]] == ["dispatchprice", "dispatchregionsum", "dispatchinterconnectorres"]
+
+
+def test_market_notices_sent_when_issued(root, tmp_path):
+    e = engine(root, tmp_path)
+    e.new_run("2026-06-22 00:00", "2026-06-23 00:00", lookback_days=3)
+    assert e.counts["market_notices"] == 3                      # notice 2 appears in both files: once
+    while e.phase == "lookback":
+        e.tick(0.05)
+    n = read(tmp_path, "nem.market_notices", e)
+    assert [r["notice_id"] for r in n] == ["1"]                 # 21 Jun 18:02 is before the start
+    e.jump("2026-06-22 07:00")
+    for _ in range(50):
+        e.tick(0.05)
+    n = read(tmp_path, "nem.market_notices", e)
+    assert [r["notice_id"] for r in n] == ["1", "2"]            # 07:10 not yet published at 07:00
+    assert n[0]["created_at_nem"] == "2026-06-21 18:02:11" and n[0]["reason_text"] == "LOR1 in SA\nline 2"
+    assert n[1]["reason_text"] in ("x", None) and n[1]["run_id"] == e.run_id
