@@ -22,3 +22,4 @@ data/reference/abs_*.parquet
 data/reference/himawari9_*.parquet
 data/reference/capacity_grid_*
 notebooks/test.ipynb
+dashboard/.env

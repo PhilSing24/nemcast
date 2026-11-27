@@ -1,0 +1,23 @@
+{
+  "name": "nemcast-solar-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "NEMCast Solar & cloud tab: React + Highcharts, reads the NEMCast API",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@highcharts/map-collection": "^2.3.3",
+    "highcharts": "^12.4.0",
+    "highcharts-react-official": "^3.2.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  }
+}
